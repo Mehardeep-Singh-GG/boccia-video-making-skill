@@ -117,3 +117,27 @@ rsync -a --exclude='.git' boccia-video-making-skill/companion-skills/boccia-viza
 - **Root Folder (Anyone with link can view/download):** https://drive.google.com/drive/folders/12ii_FIuMaJ-spXcr83JPh7DofwaObGIU
 - **Full Clickable Catalog:** [`references/GOOGLE_DRIVE_INDEX.md`](references/GOOGLE_DRIVE_INDEX.md)
 - **Sync onto your PC:** `python3 scripts/sync_from_gdrive.py --list` (then `--category <name>` or `--all`)
+
+
+---
+
+## Companion Skill #2 Included: `flow-mcp` (Google Flow)
+
+- **Bundled Skill Docs:** [`companion-skills/flow-mcp/SKILL.md`](companion-skills/flow-mcp/SKILL.md)
+- **Upstream `flow-mcp` Repo:** https://github.com/GTAI-1/flow-mcp.git
+- **Install on New PC:**
+  ```bash
+  git clone https://github.com/GTAI-1/flow-mcp.git ~/flow-mcp
+  cd ~/flow-mcp && npm install && npm run build
+  npm run login   # sign into Google Flow manually once & leave Chrome open
+  ```
+- *(Never clone `flow-mcp` inside `~/Downloads`, `~/Documents`, or `~/Desktop` on macOS due to TCC/EPERM restrictions.)*
+
+### Downloading From Google Drive (Works With OR Without Login!)
+`scripts/sync_from_gdrive.py` supports **two automatic modes**:
+1. **Authenticated `gdrive` CLI** (used automatically if signed in)
+2. **Zero-Login Public HTTPS Fallback (`--public`)** — downloads directly from the public `anyoneWithLink` Google Drive URLs with large-file confirmation handling!
+```bash
+python3 scripts/sync_from_gdrive.py --list
+python3 scripts/sync_from_gdrive.py --all --public --out ./boccia_workspace
+```
