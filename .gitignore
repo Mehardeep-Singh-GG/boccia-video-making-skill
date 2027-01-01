@@ -1,0 +1,44 @@
+# Large media binaries (all video/audio live on Google Drive — see references/GOOGLE_DRIVE_MANIFEST.json)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.zip
+*.tar.gz
+
+# Heavy generated build/runtime artifacts
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+out/
+build_tmp/
+build_v3_tmp/
+hero_raw/
+hero_vision_masks/
+seg/
+norm/
+
+# Secrets, auth tokens, Chrome profiles & local configs
+.env
+.env.*
+*token*
+*secret*
+*credential*
+*api_key*
+chrome-profile/
+.flow-mcp*/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.log
