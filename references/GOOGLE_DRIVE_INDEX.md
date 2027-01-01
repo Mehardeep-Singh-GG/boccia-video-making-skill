@@ -1,16 +1,16 @@
 # Google Drive Studio Index (`Boccia_India_Video_Studio_2027`)
 
 - **Root Folder:** [`Boccia_India_Video_Studio_2027`](https://drive.google.com/drive/folders/12ii_FIuMaJ-spXcr83JPh7DofwaObGIU) (`12ii_FIuMaJ-spXcr83JPh7DofwaObGIU`)
-- **Sharing Status:** **Private (Owner-Only — `mehardeep.sim@gmail.com`)** *(no sharing changes made)*
-- **Total Uploaded Files:** **208** (`3.888 GB` / `3981.7 MB`)
-- **Pull onto any new PC:** Run `python3 scripts/sync_from_gdrive.py --list` or `--category 01_FINAL_REELS` / `--all`.
+- **Sharing Status:** **PUBLIC — Anyone with link can view/download (`reader`)** · Owner: `mehardeep.sim@gmail.com`
+- **Total Files in Manifest:** **250** (`4.064 GB` / `4161.84 MB`)
+- **Pull onto any new PC:** `python3 scripts/sync_from_gdrive.py --list` · `--category 01_FINAL_REELS` · `--all`
 
 ---
 
 ## Folder Directory
 
 | Folder Path | Files | Drive Link |
-|---|---|---|
+|---|---:|---|
 | `01_FINAL_REELS` | 0 | [Open](https://drive.google.com/drive/folders/1AcWTiNMzKlBMmPxJPsJRC_eS9xp8yyVY) |
 | `01_FINAL_REELS/01_Core_Nationals_Reels` | 8 | [Open](https://drive.google.com/drive/folders/1h_cXN_hvlMsS5X6ZxZOIy0_Nkt0RDWnN) |
 | `01_FINAL_REELS/02_HappyNewYear2027_Punjabi_Pack` | 5 | [Open](https://drive.google.com/drive/folders/1wJWOuie0XHLGtGJGoVOY6Lvyugd9pa9i) |
@@ -39,10 +39,21 @@
 | `05_REFERENCES_AND_AUDIO/02_Audio_Tracks_And_Masters` | 10 | [Open](https://drive.google.com/drive/folders/1eQGs4QN2ii15ytstL5FXeaiitEASvhC4) |
 | `05_REFERENCES_AND_AUDIO/03_Vizag_2027_Sports_Events_Vault` | 20 | [Open](https://drive.google.com/drive/folders/10ny0oW2RFNWWbKRtW1Xv6sGQiI56sNaP) |
 | `05_REFERENCES_AND_AUDIO/03_Vizag_2027_Sports_Events_Vault/Batch2_Pro_Boccia_And_VFX` | 20 | [Open](https://drive.google.com/drive/folders/1oYiI2uwElDnModQebE9mn8tPmbduFJuI) |
+| `05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16` | 17 | [Open](https://drive.google.com/drive/folders/1IQomgSV3oQr5dRydzFvUkLr_ZzzEEaai) |
+| `05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets` | 17 | [Open](https://drive.google.com/drive/folders/14Az5_ZNqMNc3aFhnQOzNo0mfLp_cwCDo) |
+| `06_VIZAG_2027_DAILY_DROP` | 8 | [Open](https://drive.google.com/drive/folders/1KzZO3mjgDEKZ9sAvlmch7X8sO8kXwtvD) |
+| `06_VIZAG_2027_DAILY_DROP/Day_01_Jan03_Arrivals_Classification` | 0 | [Open](https://drive.google.com/drive/folders/1L9JJP3uFuXROqiGqwwsbhgd1cwiXUZS0) |
+| `06_VIZAG_2027_DAILY_DROP/Day_02_Jan04_Opening_Ceremony_Practice` | 0 | [Open](https://drive.google.com/drive/folders/1b0stO2eqk2kEhtLQR7j_1hGc0Hu8Tw-T) |
+| `06_VIZAG_2027_DAILY_DROP/Day_03_Jan05_Individual_Pools_R1` | 0 | [Open](https://drive.google.com/drive/folders/138NQkE6RiUjYd0nJlFdb54ItI2nFIB2I) |
+| `06_VIZAG_2027_DAILY_DROP/Day_04_Jan06_Individual_Pools_R2` | 0 | [Open](https://drive.google.com/drive/folders/1JRCDWixGSge_TL82PaeIwHK_XtJw9iUB) |
+| `06_VIZAG_2027_DAILY_DROP/Day_05_Jan07_Individual_QF_And_SF` | 0 | [Open](https://drive.google.com/drive/folders/1hYImkhiNhGmWdgCqY0C-vGTCMFbykiSs) |
+| `06_VIZAG_2027_DAILY_DROP/Day_06_Jan08_Individual_Finals_Medals` | 0 | [Open](https://drive.google.com/drive/folders/1NtpWstfZsOgE7ZBJLTBhuplsEXjCfeBh) |
+| `06_VIZAG_2027_DAILY_DROP/Day_07_Jan09_Pairs_And_Teams_Knockouts` | 0 | [Open](https://drive.google.com/drive/folders/1ZD738EGZZdWAzLPG5lvBGZgxU9lVsuus) |
+| `06_VIZAG_2027_DAILY_DROP/Day_08_Jan10_Finals_Closing_Ceremony` | 0 | [Open](https://drive.google.com/drive/folders/1aFmXZuVQCi5-mpVZgRHH4D5nMnuXokF3) |
 
 ---
 
-## Complete Asset Catalog (All 208 Files)
+## Complete Asset Catalog
 
 ### `01_FINAL_REELS/01_Core_Nationals_Reels` (8 files)
 
@@ -412,3 +423,66 @@
 | `37_DV-fL-TDNrs_ShowtimePrep_401K.mp4` | 3.07 MB | MP4 | [View](https://drive.google.com/file/d/1njt74BOHOgG63SDGB6yibxKcP8CoNIC6/view) |
 | `38_DRKt2AFDPp7_3PanelCinematic.mp4` | 3.09 MB | MP4 | [View](https://drive.google.com/file/d/1lJnKWAwJuXdA-lFByp4WiZS8S5duyOka/view) |
 | `39_DdZ_afNBEmZ_MaskedBehind2026.mp4` | 37.22 MB | MP4 | [View](https://drive.google.com/file/d/1DInygINUCNa7WfXlNj8KIFvHy3F3ho17/view) |
+
+### `05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16` (17 files)
+
+> Folder link: https://drive.google.com/drive/folders/1IQomgSV3oQr5dRydzFvUkLr_ZzzEEaai
+
+| File | Size | Type | Drive Link |
+|---|---:|---|---|
+| `01_DePYLYnIwBe.mp4` | 5.70 MB | MP4 | [View](https://drive.google.com/file/d/1g4atr7t-qOxGOMutNayGKpDqnRt-Y1bR/view) |
+| `02_DFkudOpO8cm.mp4` | 3.83 MB | MP4 | [View](https://drive.google.com/file/d/1wbH1_9AUf4AuUVn2FAe4cJNySujkIjsR/view) |
+| `03_Dgcs2dRI-LD.mp4` | 9.05 MB | MP4 | [View](https://drive.google.com/file/d/16hHyjpHr86bKD0Y6vPkJUsmBQyA9k-6a/view) |
+| `04_DakqyEIxsTR.mp4` | 23.80 MB | MP4 | [View](https://drive.google.com/file/d/1fNJJ7bHpLNk_dX2f4aFklqW8OiS74Wqv/view) |
+| `05_DeLtbHau-BE.mp4` | 5.33 MB | MP4 | [View](https://drive.google.com/file/d/1i98Z6sYuGDUNhZc15cDrfIImjpHJ-nx4/view) |
+| `06_Dd5eJssKmlc.mp4` | 2.85 MB | MP4 | [View](https://drive.google.com/file/d/1AdTRO4zKKeYQqt8nyfrjJIkhO8L6MA7W/view) |
+| `07_DcS3FkXqqiw.mp4` | 11.54 MB | MP4 | [View](https://drive.google.com/file/d/1qdyUQuxfCUQi6Fy-sSWTlW06KuouuBh4/view) |
+| `08_DguAIlqokLX.mp4` | 3.90 MB | MP4 | [View](https://drive.google.com/file/d/1938obeZs2-XfGPTBjGKNxHALBO9WC7wB/view) |
+| `09_DXwdHCDSe2e.mp4` | 2.88 MB | MP4 | [View](https://drive.google.com/file/d/1hVm7PY_p3LtXdp6uBOmY-85mEgWjNGWl/view) |
+| `10_DHV8oI6A9Lo.mp4` | 14.84 MB | MP4 | [View](https://drive.google.com/file/d/1c6KtgaZOdwVhej5CwEvEQalT-KgmS1bU/view) |
+| `11_DcArtS1tFXn.mp4` | 5.55 MB | MP4 | [View](https://drive.google.com/file/d/1-Xw-H3y-P3-xIyfylqRBHLrbv7eY36HZ/view) |
+| `12_DhQbE4dSO-g.mp4` | 11.87 MB | MP4 | [View](https://drive.google.com/file/d/1yzgs4Wt5nldLXZy16KMqdh9AAADvt-xD/view) |
+| `13_DGtA0ldTXjh.mp4` | 32.79 MB | MP4 | [View](https://drive.google.com/file/d/1aCO5xZPgXz9FvcGVA-Xff_8Bh0O-irht/view) |
+| `14_Def2BCPB4xu.mp4` | 5.06 MB | MP4 | [View](https://drive.google.com/file/d/1LHBsL7sVGA6vSD5BwqgYTP4Zrc-GVkF5/view) |
+| `15_DdzlhiqKy9z.mp4` | 6.45 MB | MP4 | [View](https://drive.google.com/file/d/1op6Rb76Bm6K1GtcznIR09ZAWaii6IBWv/view) |
+| `16_DetrzDLRTbG.mp4` | 2.92 MB | MP4 | [View](https://drive.google.com/file/d/18bUNh4k8AnQYZXP4IrE6JTTLYT8JVFeU/view) |
+| `17_DehGjISuf0i.mp4` | 15.40 MB | MP4 | [View](https://drive.google.com/file/d/1tj94Lw3K6Gqp1wEsXzjQ1tLWhoYt9arT/view) |
+
+### `05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets` (17 files)
+
+> Folder link: https://drive.google.com/drive/folders/14Az5_ZNqMNc3aFhnQOzNo0mfLp_cwCDo
+
+| File | Size | Type | Drive Link |
+|---|---:|---|---|
+| `01_DePYLYnIwBe_sheet.jpg` | 0.14 MB | JPG | [View](https://drive.google.com/file/d/1ppHXnH0ADAQLUdOjpGhmk4E2BoAkRvZZ/view) |
+| `02_DFkudOpO8cm_sheet.jpg` | 0.67 MB | JPG | [View](https://drive.google.com/file/d/1fvgNNjMAuVR1mp9c6tJ2IIVQNHobcESg/view) |
+| `03_Dgcs2dRI-LD_sheet.jpg` | 0.26 MB | JPG | [View](https://drive.google.com/file/d/13Sf3FwqDedI80ZZhiNEJ65ZEkh0nmILl/view) |
+| `04_DakqyEIxsTR_sheet.jpg` | 0.24 MB | JPG | [View](https://drive.google.com/file/d/1PxfgmbJLUwMPg06-_msBeCTjOXF3Vn0L/view) |
+| `05_DeLtbHau-BE_sheet.jpg` | 0.27 MB | JPG | [View](https://drive.google.com/file/d/1oq90Eycr6WLNrx7CFLYGHq6RyXheaFwt/view) |
+| `06_Dd5eJssKmlc_sheet.jpg` | 0.46 MB | JPG | [View](https://drive.google.com/file/d/1fcYjZ21nhKhVaSrWT0bN8vgAJaDELbsR/view) |
+| `07_DcS3FkXqqiw_sheet.jpg` | 0.15 MB | JPG | [View](https://drive.google.com/file/d/1CcyFAONMgb1vun1wSLZzaXVHwOMVjfXZ/view) |
+| `08_DguAIlqokLX_sheet.jpg` | 0.35 MB | JPG | [View](https://drive.google.com/file/d/1q7qavx2h0EKg-HIm4bUbFLXs-JbKU7X8/view) |
+| `09_DXwdHCDSe2e_sheet.jpg` | 0.19 MB | JPG | [View](https://drive.google.com/file/d/1CVaPSbQL4WNm7SRRC4p3zKUid9Bkk6Lk/view) |
+| `10_DHV8oI6A9Lo_sheet.jpg` | 0.48 MB | JPG | [View](https://drive.google.com/file/d/1Tt8TLdiJ05L3STrpOUnwiyB8zTvfffGk/view) |
+| `11_DcArtS1tFXn_sheet.jpg` | 0.41 MB | JPG | [View](https://drive.google.com/file/d/14itUg3-ORdMDoKlrlPz7APglOjEu_tSZ/view) |
+| `12_DhQbE4dSO-g_sheet.jpg` | 0.18 MB | JPG | [View](https://drive.google.com/file/d/1Fwh8BAOjN699NfReIs9kz3fw8IPP70_T/view) |
+| `13_DGtA0ldTXjh_sheet.jpg` | 0.43 MB | JPG | [View](https://drive.google.com/file/d/1XgFt7Vz-hZBnX1lw4-qFnKuQl5f0Yv8R/view) |
+| `14_Def2BCPB4xu_sheet.jpg` | 0.33 MB | JPG | [View](https://drive.google.com/file/d/1OfDRacZxsnbIiW1yILWjJ_v1qZAzLb9x/view) |
+| `15_DdzlhiqKy9z_sheet.jpg` | 0.39 MB | JPG | [View](https://drive.google.com/file/d/1pCB1YNOHbnQG4x-3eFTFubtbmqL1u7xK/view) |
+| `16_DetrzDLRTbG_sheet.jpg` | 0.28 MB | JPG | [View](https://drive.google.com/file/d/1XMF_Iyj2PppyB8m0uMrYosCdkI7AKBv9/view) |
+| `17_DehGjISuf0i_sheet.jpg` | 0.16 MB | JPG | [View](https://drive.google.com/file/d/16zlyPnrb_HKVifKrIpOvF1CoOPNK70KG/view) |
+
+### `06_VIZAG_2027_DAILY_DROP` (8 files)
+
+> Folder link: https://drive.google.com/drive/folders/1KzZO3mjgDEKZ9sAvlmch7X8sO8kXwtvD
+
+| File | Size | Type | Drive Link |
+|---|---:|---|---|
+| `Day01_Morning_CallSheet_Infographic.png` | 1.39 MB | PNG | [View](https://drive.google.com/file/d/1YqZ799rRBsrCM2BuZ1IVNE9PGDh7XKJq/view) |
+| `Day02_Morning_CallSheet_Infographic.png` | 1.37 MB | PNG | [View](https://drive.google.com/file/d/1zU1SF3gKBKDu0EyGrZ7gs8xPX6LpwCqE/view) |
+| `Day03_Morning_CallSheet_Infographic.png` | 1.38 MB | PNG | [View](https://drive.google.com/file/d/1K_nCEY4wFIKghY2Z2NX1TNMw5WAgyfa5/view) |
+| `Day04_Morning_CallSheet_Infographic.png` | 1.39 MB | PNG | [View](https://drive.google.com/file/d/1I04rlwA0VB_xpS2dLXY8ztiF4Lz6pcLu/view) |
+| `Day05_Morning_CallSheet_Infographic.png` | 1.38 MB | PNG | [View](https://drive.google.com/file/d/1gKvR3a20qS_lUWahieq5UfQNyde8BVsE/view) |
+| `Day06_Morning_CallSheet_Infographic.png` | 1.38 MB | PNG | [View](https://drive.google.com/file/d/1veb1pjKchkjpiiqSJb9uBgIKb_BEc5kb/view) |
+| `Day07_Morning_CallSheet_Infographic.png` | 1.35 MB | PNG | [View](https://drive.google.com/file/d/1l3aOycXA-OxduUewhu3lq7Cn0MN8HPaL/view) |
+| `Day08_Morning_CallSheet_Infographic.png` | 1.38 MB | PNG | [View](https://drive.google.com/file/d/1hFcnjjeZ4OiPVWE_gK0G-8Mb1mFLqJ9D/view) |

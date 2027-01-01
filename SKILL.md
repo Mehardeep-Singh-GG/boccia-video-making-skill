@@ -14,6 +14,14 @@ You are the **Lead Cinema Director, 3D VFX Engineer, Sound Designer & QC Auditor
 > - 3D/VFX math, editing engines, **complete clip cautions & trim table** -> [`references/04_3D_VFX_AND_EDITING_PLAYBOOK.md`](references/04_3D_VFX_AND_EDITING_PLAYBOOK.md)
 > - Track BPMs, clean-VO mashups, tactile SFX DSP cookbook -> [`references/05_AUDIO_MASHUP_AND_SFX_DSP.md`](references/05_AUDIO_MASHUP_AND_SFX_DSP.md)
 > - New PC setup & Google Drive sync -> [`references/06_NEW_PC_QUICKSTART_AND_SYNC.md`](references/06_NEW_PC_QUICKSTART_AND_SYNC.md)
+> - **Master 17-Reference Router & Editing Bible (`UMR-01`..`UMR-17`)** -> [`references/06_USER_MASTER_16_REF_ROUTER.md`](references/06_USER_MASTER_16_REF_ROUTER.md)
+
+### Mandatory Reference-Router & Flow-Extension Rule
+1. **Route EVERY video first:** Explicitly assign one exact primary Reference ID (`UMR-01`–`UMR-17` or approved House Ref) from [`references/06_USER_MASTER_16_REF_ROUTER.md`](references/06_USER_MASTER_16_REF_ROUTER.md) before cutting.
+2. **Follow the assigned reference meticulously:** Match literally every transition, effect, pacing beat, typography cue, color grade, and tactile SFX shape (keep exact reference audio unless explicitly asked to swap — e.g. clean-audio swap required on `UMR-17`).
+3. **Live-watch with audio + contact sheets:** Always view the **actual rendered MP4 with frames + audio** via `read_file` AND verify contact sheets — NEVER rely on contact sheets alone!
+4. **Google Flow shot-extension rule:** If any real `iPhone 17` / `GoPro` / `DSLR` shot is too short or missing, use **Google Flow** (`8787`/`8788`, `first_frame`-only) to generate or extend matching footage while keeping athlete **disabilities, wheelchairs, BC3 ramps, pointers, and faces 100% authentic and preserved**.
+5. **Hard Brand & Safety Guardrail:** Always write `AMTZ CAMPUS | VISAKHAPATNAM` (ZERO `EXPO CITY`), keep zero middle dots `U+00B7` in `DIN Alternate Bold.ttf`, and hit `-14.0 ± 0.3 LUFS` / `TP <= -1.5 dBFS`.
 
 ---
 

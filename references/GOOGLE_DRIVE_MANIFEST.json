@@ -1,6 +1,6 @@
 {
   "created_at": "2027-01-01T08:59:14.379394+00:00",
-  "updated_at": "2027-01-01T09:29:24.600652+00:00",
+  "updated_at": "2027-01-01T09:48:52.966271+00:00",
   "root_folder": {
     "name": "Boccia_India_Video_Studio_2027",
     "id": "12ii_FIuMaJ-spXcr83JPh7DofwaObGIU",
@@ -174,6 +174,54 @@
       "parent": "05_REFERENCES_AND_AUDIO/03_Vizag_2027_Sports_Events_Vault",
       "id": "1oYiI2uwElDnModQebE9mn8tPmbduFJuI",
       "url": "https://drive.google.com/drive/folders/1oYiI2uwElDnModQebE9mn8tPmbduFJuI"
+    },
+    "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16": {
+      "name": "04_User_Master_Ref_Pack_16",
+      "parent": "05_REFERENCES_AND_AUDIO",
+      "id": "1IQomgSV3oQr5dRydzFvUkLr_ZzzEEaai",
+      "url": "https://drive.google.com/drive/folders/1IQomgSV3oQr5dRydzFvUkLr_ZzzEEaai"
+    },
+    "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets": {
+      "name": "contact_sheets",
+      "parent": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "id": "14Az5_ZNqMNc3aFhnQOzNo0mfLp_cwCDo",
+      "url": "https://drive.google.com/drive/folders/14Az5_ZNqMNc3aFhnQOzNo0mfLp_cwCDo"
+    },
+    "06_VIZAG_2027_DAILY_DROP": {
+      "id": "1KzZO3mjgDEKZ9sAvlmch7X8sO8kXwtvD",
+      "url": "https://drive.google.com/drive/folders/1KzZO3mjgDEKZ9sAvlmch7X8sO8kXwtvD"
+    },
+    "06_VIZAG_2027_DAILY_DROP/Day_01_Jan03_Arrivals_Classification": {
+      "id": "1L9JJP3uFuXROqiGqwwsbhgd1cwiXUZS0",
+      "url": "https://drive.google.com/drive/folders/1L9JJP3uFuXROqiGqwwsbhgd1cwiXUZS0"
+    },
+    "06_VIZAG_2027_DAILY_DROP/Day_02_Jan04_Opening_Ceremony_Practice": {
+      "id": "1b0stO2eqk2kEhtLQR7j_1hGc0Hu8Tw-T",
+      "url": "https://drive.google.com/drive/folders/1b0stO2eqk2kEhtLQR7j_1hGc0Hu8Tw-T"
+    },
+    "06_VIZAG_2027_DAILY_DROP/Day_03_Jan05_Individual_Pools_R1": {
+      "id": "138NQkE6RiUjYd0nJlFdb54ItI2nFIB2I",
+      "url": "https://drive.google.com/drive/folders/138NQkE6RiUjYd0nJlFdb54ItI2nFIB2I"
+    },
+    "06_VIZAG_2027_DAILY_DROP/Day_04_Jan06_Individual_Pools_R2": {
+      "id": "1JRCDWixGSge_TL82PaeIwHK_XtJw9iUB",
+      "url": "https://drive.google.com/drive/folders/1JRCDWixGSge_TL82PaeIwHK_XtJw9iUB"
+    },
+    "06_VIZAG_2027_DAILY_DROP/Day_05_Jan07_Individual_QF_And_SF": {
+      "id": "1hYImkhiNhGmWdgCqY0C-vGTCMFbykiSs",
+      "url": "https://drive.google.com/drive/folders/1hYImkhiNhGmWdgCqY0C-vGTCMFbykiSs"
+    },
+    "06_VIZAG_2027_DAILY_DROP/Day_06_Jan08_Individual_Finals_Medals": {
+      "id": "1NtpWstfZsOgE7ZBJLTBhuplsEXjCfeBh",
+      "url": "https://drive.google.com/drive/folders/1NtpWstfZsOgE7ZBJLTBhuplsEXjCfeBh"
+    },
+    "06_VIZAG_2027_DAILY_DROP/Day_07_Jan09_Pairs_And_Teams_Knockouts": {
+      "id": "1ZD738EGZZdWAzLPG5lvBGZgxU9lVsuus",
+      "url": "https://drive.google.com/drive/folders/1ZD738EGZZdWAzLPG5lvBGZgxU9lVsuus"
+    },
+    "06_VIZAG_2027_DAILY_DROP/Day_08_Jan10_Finals_Closing_Ceremony": {
+      "id": "1aFmXZuVQCi5-mpVZgRHH4D5nMnuXokF3",
+      "url": "https://drive.google.com/drive/folders/1aFmXZuVQCi5-mpVZgRHH4D5nMnuXokF3"
     }
   },
   "files": [
@@ -2767,6 +2815,505 @@
       "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/Vizag_2027_Sports_Events_Vault/Batch2_Pro_Boccia_And_VFX/39_DdZ_afNBEmZ_MaskedBehind2026.mp4",
       "is_archive": false,
       "note": "Batch2 Pro Boccia & VFX curated reference reel"
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/01_DePYLYnIwBe.mp4",
+      "name": "01_DePYLYnIwBe.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1g4atr7t-qOxGOMutNayGKpDqnRt-Y1bR",
+      "url": "https://drive.google.com/file/d/1g4atr7t-qOxGOMutNayGKpDqnRt-Y1bR/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 5972554,
+      "size_mb": 5.7,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/01_DePYLYnIwBe.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/02_DFkudOpO8cm.mp4",
+      "name": "02_DFkudOpO8cm.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1wbH1_9AUf4AuUVn2FAe4cJNySujkIjsR",
+      "url": "https://drive.google.com/file/d/1wbH1_9AUf4AuUVn2FAe4cJNySujkIjsR/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 4015796,
+      "size_mb": 3.83,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/02_DFkudOpO8cm.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/03_Dgcs2dRI-LD.mp4",
+      "name": "03_Dgcs2dRI-LD.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "16hHyjpHr86bKD0Y6vPkJUsmBQyA9k-6a",
+      "url": "https://drive.google.com/file/d/16hHyjpHr86bKD0Y6vPkJUsmBQyA9k-6a/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 9489498,
+      "size_mb": 9.05,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/03_Dgcs2dRI-LD.mp4",
+      "is_archive": false,
+      "note": "SHA-256 identical to 05_REFERENCES_AND_AUDIO/01_All_Instagram_And_Hunted_3D_References/R7_Dgcs2dRI-LD.mp4 (deduplicated pointer, not re-uploaded)"
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/04_DakqyEIxsTR.mp4",
+      "name": "04_DakqyEIxsTR.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1fNJJ7bHpLNk_dX2f4aFklqW8OiS74Wqv",
+      "url": "https://drive.google.com/file/d/1fNJJ7bHpLNk_dX2f4aFklqW8OiS74Wqv/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 24952158,
+      "size_mb": 23.8,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/04_DakqyEIxsTR.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/05_DeLtbHau-BE.mp4",
+      "name": "05_DeLtbHau-BE.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1i98Z6sYuGDUNhZc15cDrfIImjpHJ-nx4",
+      "url": "https://drive.google.com/file/d/1i98Z6sYuGDUNhZc15cDrfIImjpHJ-nx4/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 5589616,
+      "size_mb": 5.33,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/05_DeLtbHau-BE.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/06_Dd5eJssKmlc.mp4",
+      "name": "06_Dd5eJssKmlc.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1AdTRO4zKKeYQqt8nyfrjJIkhO8L6MA7W",
+      "url": "https://drive.google.com/file/d/1AdTRO4zKKeYQqt8nyfrjJIkhO8L6MA7W/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 2984542,
+      "size_mb": 2.85,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/06_Dd5eJssKmlc.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/07_DcS3FkXqqiw.mp4",
+      "name": "07_DcS3FkXqqiw.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1qdyUQuxfCUQi6Fy-sSWTlW06KuouuBh4",
+      "url": "https://drive.google.com/file/d/1qdyUQuxfCUQi6Fy-sSWTlW06KuouuBh4/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 12100657,
+      "size_mb": 11.54,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/07_DcS3FkXqqiw.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/08_DguAIlqokLX.mp4",
+      "name": "08_DguAIlqokLX.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1938obeZs2-XfGPTBjGKNxHALBO9WC7wB",
+      "url": "https://drive.google.com/file/d/1938obeZs2-XfGPTBjGKNxHALBO9WC7wB/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 4088438,
+      "size_mb": 3.9,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/08_DguAIlqokLX.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/09_DXwdHCDSe2e.mp4",
+      "name": "09_DXwdHCDSe2e.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1hVm7PY_p3LtXdp6uBOmY-85mEgWjNGWl",
+      "url": "https://drive.google.com/file/d/1hVm7PY_p3LtXdp6uBOmY-85mEgWjNGWl/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 3024500,
+      "size_mb": 2.88,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/09_DXwdHCDSe2e.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/10_DHV8oI6A9Lo.mp4",
+      "name": "10_DHV8oI6A9Lo.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1c6KtgaZOdwVhej5CwEvEQalT-KgmS1bU",
+      "url": "https://drive.google.com/file/d/1c6KtgaZOdwVhej5CwEvEQalT-KgmS1bU/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 15556676,
+      "size_mb": 14.84,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/10_DHV8oI6A9Lo.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/11_DcArtS1tFXn.mp4",
+      "name": "11_DcArtS1tFXn.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1-Xw-H3y-P3-xIyfylqRBHLrbv7eY36HZ",
+      "url": "https://drive.google.com/file/d/1-Xw-H3y-P3-xIyfylqRBHLrbv7eY36HZ/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 5815428,
+      "size_mb": 5.55,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/11_DcArtS1tFXn.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/12_DhQbE4dSO-g.mp4",
+      "name": "12_DhQbE4dSO-g.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1yzgs4Wt5nldLXZy16KMqdh9AAADvt-xD",
+      "url": "https://drive.google.com/file/d/1yzgs4Wt5nldLXZy16KMqdh9AAADvt-xD/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 12447313,
+      "size_mb": 11.87,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/12_DhQbE4dSO-g.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/13_DGtA0ldTXjh.mp4",
+      "name": "13_DGtA0ldTXjh.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1aCO5xZPgXz9FvcGVA-Xff_8Bh0O-irht",
+      "url": "https://drive.google.com/file/d/1aCO5xZPgXz9FvcGVA-Xff_8Bh0O-irht/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 34381523,
+      "size_mb": 32.79,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/13_DGtA0ldTXjh.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/14_Def2BCPB4xu.mp4",
+      "name": "14_Def2BCPB4xu.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1LHBsL7sVGA6vSD5BwqgYTP4Zrc-GVkF5",
+      "url": "https://drive.google.com/file/d/1LHBsL7sVGA6vSD5BwqgYTP4Zrc-GVkF5/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 5303418,
+      "size_mb": 5.06,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/14_Def2BCPB4xu.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/15_DdzlhiqKy9z.mp4",
+      "name": "15_DdzlhiqKy9z.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1op6Rb76Bm6K1GtcznIR09ZAWaii6IBWv",
+      "url": "https://drive.google.com/file/d/1op6Rb76Bm6K1GtcznIR09ZAWaii6IBWv/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 6762561,
+      "size_mb": 6.45,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/15_DdzlhiqKy9z.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/16_DetrzDLRTbG.mp4",
+      "name": "16_DetrzDLRTbG.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "18bUNh4k8AnQYZXP4IrE6JTTLYT8JVFeU",
+      "url": "https://drive.google.com/file/d/18bUNh4k8AnQYZXP4IrE6JTTLYT8JVFeU/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 3064937,
+      "size_mb": 2.92,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/16_DetrzDLRTbG.mp4",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/17_DehGjISuf0i.mp4",
+      "name": "17_DehGjISuf0i.mp4",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16",
+      "file_id": "1tj94Lw3K6Gqp1wEsXzjQ1tLWhoYt9arT",
+      "url": "https://drive.google.com/file/d/1tj94Lw3K6Gqp1wEsXzjQ1tLWhoYt9arT/view",
+      "mime_type": "video/mp4",
+      "size_bytes": 16143607,
+      "size_mb": 15.4,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/17_DehGjISuf0i.mp4",
+      "is_archive": false,
+      "source_url": "https://www.instagram.com/p/DehGjISuf0i/",
+      "note": "Added 17th ref (UMR-17); swap explicit rap to clean instrumental for BSFI!"
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/01_DePYLYnIwBe_sheet.jpg",
+      "name": "01_DePYLYnIwBe_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1ppHXnH0ADAQLUdOjpGhmk4E2BoAkRvZZ",
+      "url": "https://drive.google.com/file/d/1ppHXnH0ADAQLUdOjpGhmk4E2BoAkRvZZ/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 143962,
+      "size_mb": 0.14,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/01_DePYLYnIwBe_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/02_DFkudOpO8cm_sheet.jpg",
+      "name": "02_DFkudOpO8cm_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1fvgNNjMAuVR1mp9c6tJ2IIVQNHobcESg",
+      "url": "https://drive.google.com/file/d/1fvgNNjMAuVR1mp9c6tJ2IIVQNHobcESg/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 702039,
+      "size_mb": 0.67,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/02_DFkudOpO8cm_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/03_Dgcs2dRI-LD_sheet.jpg",
+      "name": "03_Dgcs2dRI-LD_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "13Sf3FwqDedI80ZZhiNEJ65ZEkh0nmILl",
+      "url": "https://drive.google.com/file/d/13Sf3FwqDedI80ZZhiNEJ65ZEkh0nmILl/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 275423,
+      "size_mb": 0.26,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/03_Dgcs2dRI-LD_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/04_DakqyEIxsTR_sheet.jpg",
+      "name": "04_DakqyEIxsTR_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1PxfgmbJLUwMPg06-_msBeCTjOXF3Vn0L",
+      "url": "https://drive.google.com/file/d/1PxfgmbJLUwMPg06-_msBeCTjOXF3Vn0L/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 249965,
+      "size_mb": 0.24,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/04_DakqyEIxsTR_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/05_DeLtbHau-BE_sheet.jpg",
+      "name": "05_DeLtbHau-BE_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1oq90Eycr6WLNrx7CFLYGHq6RyXheaFwt",
+      "url": "https://drive.google.com/file/d/1oq90Eycr6WLNrx7CFLYGHq6RyXheaFwt/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 280961,
+      "size_mb": 0.27,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/05_DeLtbHau-BE_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/06_Dd5eJssKmlc_sheet.jpg",
+      "name": "06_Dd5eJssKmlc_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1fcYjZ21nhKhVaSrWT0bN8vgAJaDELbsR",
+      "url": "https://drive.google.com/file/d/1fcYjZ21nhKhVaSrWT0bN8vgAJaDELbsR/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 484067,
+      "size_mb": 0.46,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/06_Dd5eJssKmlc_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/07_DcS3FkXqqiw_sheet.jpg",
+      "name": "07_DcS3FkXqqiw_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1CcyFAONMgb1vun1wSLZzaXVHwOMVjfXZ",
+      "url": "https://drive.google.com/file/d/1CcyFAONMgb1vun1wSLZzaXVHwOMVjfXZ/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 159173,
+      "size_mb": 0.15,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/07_DcS3FkXqqiw_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/08_DguAIlqokLX_sheet.jpg",
+      "name": "08_DguAIlqokLX_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1q7qavx2h0EKg-HIm4bUbFLXs-JbKU7X8",
+      "url": "https://drive.google.com/file/d/1q7qavx2h0EKg-HIm4bUbFLXs-JbKU7X8/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 370348,
+      "size_mb": 0.35,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/08_DguAIlqokLX_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/09_DXwdHCDSe2e_sheet.jpg",
+      "name": "09_DXwdHCDSe2e_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1CVaPSbQL4WNm7SRRC4p3zKUid9Bkk6Lk",
+      "url": "https://drive.google.com/file/d/1CVaPSbQL4WNm7SRRC4p3zKUid9Bkk6Lk/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 199984,
+      "size_mb": 0.19,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/09_DXwdHCDSe2e_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/10_DHV8oI6A9Lo_sheet.jpg",
+      "name": "10_DHV8oI6A9Lo_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1Tt8TLdiJ05L3STrpOUnwiyB8zTvfffGk",
+      "url": "https://drive.google.com/file/d/1Tt8TLdiJ05L3STrpOUnwiyB8zTvfffGk/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 502414,
+      "size_mb": 0.48,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/10_DHV8oI6A9Lo_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/11_DcArtS1tFXn_sheet.jpg",
+      "name": "11_DcArtS1tFXn_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "14itUg3-ORdMDoKlrlPz7APglOjEu_tSZ",
+      "url": "https://drive.google.com/file/d/14itUg3-ORdMDoKlrlPz7APglOjEu_tSZ/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 431957,
+      "size_mb": 0.41,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/11_DcArtS1tFXn_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/12_DhQbE4dSO-g_sheet.jpg",
+      "name": "12_DhQbE4dSO-g_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1Fwh8BAOjN699NfReIs9kz3fw8IPP70_T",
+      "url": "https://drive.google.com/file/d/1Fwh8BAOjN699NfReIs9kz3fw8IPP70_T/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 184966,
+      "size_mb": 0.18,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/12_DhQbE4dSO-g_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/13_DGtA0ldTXjh_sheet.jpg",
+      "name": "13_DGtA0ldTXjh_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1XgFt7Vz-hZBnX1lw4-qFnKuQl5f0Yv8R",
+      "url": "https://drive.google.com/file/d/1XgFt7Vz-hZBnX1lw4-qFnKuQl5f0Yv8R/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 446304,
+      "size_mb": 0.43,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/13_DGtA0ldTXjh_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/14_Def2BCPB4xu_sheet.jpg",
+      "name": "14_Def2BCPB4xu_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1OfDRacZxsnbIiW1yILWjJ_v1qZAzLb9x",
+      "url": "https://drive.google.com/file/d/1OfDRacZxsnbIiW1yILWjJ_v1qZAzLb9x/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 344055,
+      "size_mb": 0.33,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/14_Def2BCPB4xu_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/15_DdzlhiqKy9z_sheet.jpg",
+      "name": "15_DdzlhiqKy9z_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1pCB1YNOHbnQG4x-3eFTFubtbmqL1u7xK",
+      "url": "https://drive.google.com/file/d/1pCB1YNOHbnQG4x-3eFTFubtbmqL1u7xK/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 413545,
+      "size_mb": 0.39,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/15_DdzlhiqKy9z_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/16_DetrzDLRTbG_sheet.jpg",
+      "name": "16_DetrzDLRTbG_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "1XMF_Iyj2PppyB8m0uMrYosCdkI7AKBv9",
+      "url": "https://drive.google.com/file/d/1XMF_Iyj2PppyB8m0uMrYosCdkI7AKBv9/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 293068,
+      "size_mb": 0.28,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/16_DetrzDLRTbG_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets/17_DehGjISuf0i_sheet.jpg",
+      "name": "17_DehGjISuf0i_sheet.jpg",
+      "folder": "05_REFERENCES_AND_AUDIO/04_User_Master_Ref_Pack_16/contact_sheets",
+      "file_id": "16zlyPnrb_HKVifKrIpOvF1CoOPNK70KG",
+      "url": "https://drive.google.com/file/d/16zlyPnrb_HKVifKrIpOvF1CoOPNK70KG/view",
+      "mime_type": "image/jpeg",
+      "size_bytes": 169181,
+      "size_mb": 0.16,
+      "local_source": "<BOCCIA_WORKSPACE>/05_REFERENCES_AND_AUDIO/01_Instagram_References/User_Master_Ref_Pack_16/_sheets/17_DehGjISuf0i_sheet.jpg",
+      "is_archive": false
+    },
+    {
+      "relative_path": "06_VIZAG_2027_DAILY_DROP/Day01_Morning_CallSheet_Infographic.png",
+      "name": "Day01_Morning_CallSheet_Infographic.png",
+      "folder": "06_VIZAG_2027_DAILY_DROP",
+      "file_id": "1YqZ799rRBsrCM2BuZ1IVNE9PGDh7XKJq",
+      "url": "https://drive.google.com/file/d/1YqZ799rRBsrCM2BuZ1IVNE9PGDh7XKJq/view",
+      "size_bytes": 1456937,
+      "size_mb": 1.39,
+      "local_source": "<BOCCIA_WORKSPACE>/06_PROJECTS_AND_SCRIPTS/06_Vizag_Daily_Shoot_Studio/All_8_CallSheets_3D/Day01_Morning_CallSheet_Infographic.png",
+      "is_archive": false
+    },
+    {
+      "relative_path": "06_VIZAG_2027_DAILY_DROP/Day02_Morning_CallSheet_Infographic.png",
+      "name": "Day02_Morning_CallSheet_Infographic.png",
+      "folder": "06_VIZAG_2027_DAILY_DROP",
+      "file_id": "1zU1SF3gKBKDu0EyGrZ7gs8xPX6LpwCqE",
+      "url": "https://drive.google.com/file/d/1zU1SF3gKBKDu0EyGrZ7gs8xPX6LpwCqE/view",
+      "size_bytes": 1438650,
+      "size_mb": 1.37,
+      "local_source": "<BOCCIA_WORKSPACE>/06_PROJECTS_AND_SCRIPTS/06_Vizag_Daily_Shoot_Studio/All_8_CallSheets_3D/Day02_Morning_CallSheet_Infographic.png",
+      "is_archive": false
+    },
+    {
+      "relative_path": "06_VIZAG_2027_DAILY_DROP/Day03_Morning_CallSheet_Infographic.png",
+      "name": "Day03_Morning_CallSheet_Infographic.png",
+      "folder": "06_VIZAG_2027_DAILY_DROP",
+      "file_id": "1K_nCEY4wFIKghY2Z2NX1TNMw5WAgyfa5",
+      "url": "https://drive.google.com/file/d/1K_nCEY4wFIKghY2Z2NX1TNMw5WAgyfa5/view",
+      "size_bytes": 1448445,
+      "size_mb": 1.38,
+      "local_source": "<BOCCIA_WORKSPACE>/06_PROJECTS_AND_SCRIPTS/06_Vizag_Daily_Shoot_Studio/All_8_CallSheets_3D/Day03_Morning_CallSheet_Infographic.png",
+      "is_archive": false
+    },
+    {
+      "relative_path": "06_VIZAG_2027_DAILY_DROP/Day04_Morning_CallSheet_Infographic.png",
+      "name": "Day04_Morning_CallSheet_Infographic.png",
+      "folder": "06_VIZAG_2027_DAILY_DROP",
+      "file_id": "1I04rlwA0VB_xpS2dLXY8ztiF4Lz6pcLu",
+      "url": "https://drive.google.com/file/d/1I04rlwA0VB_xpS2dLXY8ztiF4Lz6pcLu/view",
+      "size_bytes": 1456338,
+      "size_mb": 1.39,
+      "local_source": "<BOCCIA_WORKSPACE>/06_PROJECTS_AND_SCRIPTS/06_Vizag_Daily_Shoot_Studio/All_8_CallSheets_3D/Day04_Morning_CallSheet_Infographic.png",
+      "is_archive": false
+    },
+    {
+      "relative_path": "06_VIZAG_2027_DAILY_DROP/Day05_Morning_CallSheet_Infographic.png",
+      "name": "Day05_Morning_CallSheet_Infographic.png",
+      "folder": "06_VIZAG_2027_DAILY_DROP",
+      "file_id": "1gKvR3a20qS_lUWahieq5UfQNyde8BVsE",
+      "url": "https://drive.google.com/file/d/1gKvR3a20qS_lUWahieq5UfQNyde8BVsE/view",
+      "size_bytes": 1442871,
+      "size_mb": 1.38,
+      "local_source": "<BOCCIA_WORKSPACE>/06_PROJECTS_AND_SCRIPTS/06_Vizag_Daily_Shoot_Studio/All_8_CallSheets_3D/Day05_Morning_CallSheet_Infographic.png",
+      "is_archive": false
+    },
+    {
+      "relative_path": "06_VIZAG_2027_DAILY_DROP/Day06_Morning_CallSheet_Infographic.png",
+      "name": "Day06_Morning_CallSheet_Infographic.png",
+      "folder": "06_VIZAG_2027_DAILY_DROP",
+      "file_id": "1veb1pjKchkjpiiqSJb9uBgIKb_BEc5kb",
+      "url": "https://drive.google.com/file/d/1veb1pjKchkjpiiqSJb9uBgIKb_BEc5kb/view",
+      "size_bytes": 1442153,
+      "size_mb": 1.38,
+      "local_source": "<BOCCIA_WORKSPACE>/06_PROJECTS_AND_SCRIPTS/06_Vizag_Daily_Shoot_Studio/All_8_CallSheets_3D/Day06_Morning_CallSheet_Infographic.png",
+      "is_archive": false
+    },
+    {
+      "relative_path": "06_VIZAG_2027_DAILY_DROP/Day07_Morning_CallSheet_Infographic.png",
+      "name": "Day07_Morning_CallSheet_Infographic.png",
+      "folder": "06_VIZAG_2027_DAILY_DROP",
+      "file_id": "1l3aOycXA-OxduUewhu3lq7Cn0MN8HPaL",
+      "url": "https://drive.google.com/file/d/1l3aOycXA-OxduUewhu3lq7Cn0MN8HPaL/view",
+      "size_bytes": 1415459,
+      "size_mb": 1.35,
+      "local_source": "<BOCCIA_WORKSPACE>/06_PROJECTS_AND_SCRIPTS/06_Vizag_Daily_Shoot_Studio/All_8_CallSheets_3D/Day07_Morning_CallSheet_Infographic.png",
+      "is_archive": false
+    },
+    {
+      "relative_path": "06_VIZAG_2027_DAILY_DROP/Day08_Morning_CallSheet_Infographic.png",
+      "name": "Day08_Morning_CallSheet_Infographic.png",
+      "folder": "06_VIZAG_2027_DAILY_DROP",
+      "file_id": "1hFcnjjeZ4OiPVWE_gK0G-8Mb1mFLqJ9D",
+      "url": "https://drive.google.com/file/d/1hFcnjjeZ4OiPVWE_gK0G-8Mb1mFLqJ9D/view",
+      "size_bytes": 1442888,
+      "size_mb": 1.38,
+      "local_source": "<BOCCIA_WORKSPACE>/06_PROJECTS_AND_SCRIPTS/06_Vizag_Daily_Shoot_Studio/All_8_CallSheets_3D/Day08_Morning_CallSheet_Infographic.png",
+      "is_archive": false
     }
   ],
   "failed": [],
@@ -2806,9 +3353,12 @@
     "total_files_uploaded": 208,
     "total_archives_uploaded": 4,
     "total_bytes": 4175115988,
-    "total_mb": 3981.7,
-    "total_gb": 3.888,
+    "total_mb": 4161.84,
+    "total_gb": 4.064,
     "failed_count": 0,
-    "sharing": "strictly_private_owner_only"
-  }
+    "sharing": "strictly_private_owner_only",
+    "total_files": 250,
+    "total_folders": 40
+  },
+  "sharing_status": "PUBLIC (anyoneWithLink: reader) \u2014 owner mehardeep.sim@gmail.com"
 }
