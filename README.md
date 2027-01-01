@@ -94,3 +94,26 @@ See [`references/03_REFERENCES_AND_REEL_CATALOG.md`](references/03_REFERENCES_AN
 ## License & Rights
 
 Workflow scripts, templates, and documentation are maintained for **Boccia India / BSFI** production use. Official BSFI / Boccia India logos in `assets/logos/` remain property of the Boccia Sports Federation of India. Third-party commercial music tracks are **not** bundled in this repository.
+
+
+---
+
+## Companion Skill Included: `boccia-vizag-daily-shoot-studio`
+
+This repository bundles **both** Boccia India Antigravity skills together:
+
+1. **`SKILL.md` (repo root)** — **`boccia-video-making`**: Core editing, 3D VFX, Dual Google Flow (`8787`/`8788`), sculpted tactile SFX (`-14.0 LUFS`), **17-Reference Master Router (`UMR-01`..`UMR-17`)**, live-watch MP4 QA, and Google Drive sync (`250` files, `4.064 GB`, **public view/download link**).
+2. **`companion-skills/boccia-vizag-daily-shoot-studio/`** — **`boccia-vizag-daily-shoot-studio`**: Complete 8-day on-site shooting operating system for the **11th National Boccia Championships 2027 (`3–10 January 2027`, `AMTZ CAMPUS | VISAKHAPATNAM`)** — includes 2× Retina **3D Isometric Morning Call-Sheet Infographic generator**, `G1–G8` GoPro + iPhone 17/Gimbal + DSLR court map, 16 Reel concepts (2/day), curated 40-reel IG sports-events vault map, and the nightly hybrid workflow (**iPhone → Google Drive · GoPro & DSLR → Laptop**).
+
+### Install Both Skills on Any New PC (macOS / Linux)
+```bash
+git clone https://github.com/Mehardeep-Singh-GG/boccia-video-making-skill.git
+mkdir -p ~/.gemini/config/skills/boccia-video-making ~/.gemini/config/skills/boccia-vizag-daily-shoot-studio
+rsync -a --exclude='.git' --exclude='companion-skills' boccia-video-making-skill/ ~/.gemini/config/skills/boccia-video-making/
+rsync -a --exclude='.git' boccia-video-making-skill/companion-skills/boccia-vizag-daily-shoot-studio/ ~/.gemini/config/skills/boccia-vizag-daily-shoot-studio/
+```
+
+### Public Google Drive Media Studio
+- **Root Folder (Anyone with link can view/download):** https://drive.google.com/drive/folders/12ii_FIuMaJ-spXcr83JPh7DofwaObGIU
+- **Full Clickable Catalog:** [`references/GOOGLE_DRIVE_INDEX.md`](references/GOOGLE_DRIVE_INDEX.md)
+- **Sync onto your PC:** `python3 scripts/sync_from_gdrive.py --list` (then `--category <name>` or `--all`)

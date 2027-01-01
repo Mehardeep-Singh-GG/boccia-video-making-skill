@@ -1,0 +1,2434 @@
+{
+  "event": "11th National Boccia Championships 2027",
+  "venue_display": "AMTZ CAMPUS | VISAKHAPATNAM",
+  "venue_full": "AMTZ Campus, Visakhapatnam, Andhra Pradesh",
+  "dates": "3 - 10 January 2027",
+  "organizer": "Boccia Sports Federation of India (BSFI)",
+  "website": "bocciaindia.com",
+  "instagram": "@boccia_india",
+  "note": "ZERO EXPO CITY anywhere. Official BSFI dates/venue/divisions confirmed; daily hour-by-hour match times follow standard World Boccia/BSFI 8-day championship format and can be updated on Day 1 arrival.",
+  "days": [
+    {
+      "day": 1,
+      "date_label": "03 JAN 2027",
+      "weekday": "SUNDAY",
+      "phase": "ARRIVALS, CLASSIFICATION & EQUIPMENT CHECK",
+      "schedule_status": "CONFIRMED ARRIVAL DAY | CHECK ROOMS ON SITE",
+      "itinerary_slots": [
+        {
+          "time": "08:30",
+          "label": "Team Arrivals & Check-In"
+        },
+        {
+          "time": "11:00",
+          "label": "Medical Classification"
+        },
+        {
+          "time": "14:00",
+          "label": "Ramp & Ball Inspection"
+        },
+        {
+          "time": "16:00",
+          "label": "Open Court Warm-Up"
+        }
+      ],
+      "court_diagram": {
+        "focus_note": "Focus: Threshold arrivals, Box 1-6 top-down stencils & clean V-Line VFX plate!",
+        "gopro_mounts": [
+          {
+            "id": "G1",
+            "x": 0.92,
+            "y": 0.96,
+            "label": "G1 Door / Entry Low"
+          },
+          {
+            "id": "G3",
+            "x": 0.04,
+            "y": 0.62,
+            "label": "G3 Floor Skid Slide"
+          },
+          {
+            "id": "G7",
+            "x": 0.8,
+            "y": 0.03,
+            "label": "G7 Balcony Wide"
+          }
+        ],
+        "gimbal_paths": [
+          {
+            "points": [
+              [
+                0.14,
+                0.92
+              ],
+              [
+                0.5,
+                0.92
+              ],
+              [
+                0.86,
+                0.92
+              ]
+            ],
+            "label": "Box 1-6 Top-Down Scan"
+          },
+          {
+            "points": [
+              [
+                0.92,
+                0.72
+              ],
+              [
+                0.92,
+                0.42
+              ],
+              [
+                0.92,
+                0.22
+              ]
+            ],
+            "label": "Sideline Arrival Glide"
+          }
+        ],
+        "dslr_stations": [
+          {
+            "id": "D1",
+            "x": 0.94,
+            "y": 0.8,
+            "label": "D1 Seated Eye-Level (70-200)"
+          },
+          {
+            "id": "D2",
+            "x": 0.14,
+            "y": 0.2,
+            "label": "D2 Court Wide (24-70)"
+          }
+        ],
+        "special_markers": [
+          {
+            "x": 0.5,
+            "y": 0.66,
+            "label": "VFX PLATE: Red Ball Roll Over V-Line"
+          }
+        ]
+      },
+      "reel_1": {
+        "code": "R01",
+        "title": "BOCCIA NATIONALS LOADING",
+        "ref_file": "02_DSStTNHjTB0_SportsDayHype_1.5M.mp4 (1.5M views)",
+        "song_vibe": "Crisp riser -> hip-hop drop (~100 BPM)",
+        "tough_vfx": "B&W frozen squad -> red ball toss upward triggers full-color bloom + ball becomes 'O' in LOADING!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 LOCK",
+            "text": "Wide AMTZ aisle: 8-12 athletes/vols frozen arms-crossed (6s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "120FPS LOCK",
+            "text": "Same framing! Hero tosses red ball straight UP; squad erupts (5s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 MACRO",
+            "text": "Red stitched leather ball resting in palm / rolling on blue tape (4s)."
+          },
+          {
+            "gear": "GP",
+            "spec": "G1 4K60W",
+            "text": "Floor-level entry: wheelchairs rolling past lens into arena (8s)."
+          }
+        ],
+        "short_title": "BOCCIA NATIONALS LOADING",
+        "short_ref": "SportsDay Hype · 1.5M",
+        "short_vfx": "B&W freeze → red ball toss triggers color bloom",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · LOCK",
+            "cue": "Frozen squad aisle"
+          },
+          {
+            "gear": "iP17",
+            "spec": "120fps · LOCK",
+            "cue": "Ball toss UP & erupt"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · MACRO",
+            "cue": "Red stitched leather"
+          },
+          {
+            "gear": "GP",
+            "spec": "G1 · 4K60W",
+            "cue": "Wheelchair entry roll"
+          }
+        ]
+      },
+      "reel_2": {
+        "code": "R02",
+        "title": "SIX BOXES. ONE COURT.",
+        "ref_file": "00_UserAttached_ChristAthletic2026_ToughRef.mp4",
+        "song_vibe": "Heavy minimal trap/bass pulse (80/160 BPM)",
+        "tough_vfx": "Fast Box 6->5->4->3->2->1 stencil countdown + planar-tracked B&W logo painted on Taraflex floor grit!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 90DEG",
+            "text": "Top-down centered Box numbers 1, 2, 3, 4, 5, 6 (2s each, Grid ON)."
+          },
+          {
+            "gear": "GP",
+            "spec": "G3 4K60W",
+            "text": "Ultra-low floor skid along court tape & V-Line (8s smooth push)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 VFX",
+            "text": "CLEAN PLATE: Top-down V-Line; roll 1 red ball bottom->top (6s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 MACRO",
+            "text": "Inspection: ball roll gauge, caliper check, kit bag unzip (4x 3s)."
+          }
+        ],
+        "short_title": "SIX BOXES. ONE COURT.",
+        "short_ref": "ChristAthletic Tough",
+        "short_vfx": "Box 6→1 stencil countdown + floor logo track",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · 90°",
+            "cue": "Top-down Boxes 1–6"
+          },
+          {
+            "gear": "GP",
+            "spec": "G3 · 4K60W",
+            "cue": "Ultra-low floor skid"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · VFX",
+            "cue": "V-Line red ball plate"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · MACRO",
+            "cue": "Caliper & gauge check"
+          }
+        ]
+      },
+      "dslr_posts": [
+        {
+          "title": "CAROUSEL: TOUCHDOWN VIZAG (8 SLIDES)",
+          "lens": "24-70mm + 70-200mm f/2.8 | 1/1000s | Eye-Level",
+          "brief": "AMTZ hall wide reveal + seated arrival smiles + leather ball/BC3 ramp bolt/badge flatlay."
+        }
+      ],
+      "nightly_tip": "Drop raw clips into Vizag_2027_Raw/Day_01/{iPhone17_Gimbal,GoPro,DSLR} + optional Notes.txt before sleep!",
+      "poster": {
+        "hero_title": "ARRIVALS & SETUP",
+        "focus_short": "Threshold entries & V-Line plate",
+        "hero_prop": "vfx_plate",
+        "show_roll_trail": true,
+        "itinerary_short": [
+          {
+            "time": "08:30",
+            "label": "Arrivals"
+          },
+          {
+            "time": "11:00",
+            "label": "Classify"
+          },
+          {
+            "time": "14:00",
+            "label": "Ramp Check"
+          },
+          {
+            "time": "16:00",
+            "label": "Warm-Up"
+          }
+        ],
+        "dslr_title": "TOUCHDOWN VIZAG · 8 SLIDES",
+        "dslr_spec": "1/1000s · f/2.8 · Eye-Level",
+        "dslr_tags": [
+          "AMTZ Hall Wide",
+          "Arrival Smiles",
+          "Leather Ball Flatlay"
+        ],
+        "balls": [
+          [
+            3.02,
+            4.95,
+            "jack",
+            0.25
+          ],
+          [
+            2.32,
+            5.65,
+            "red",
+            0.27
+          ],
+          [
+            3.68,
+            5.3,
+            "blue",
+            0.27
+          ],
+          [
+            2.85,
+            8.7,
+            "red",
+            0.29
+          ],
+          [
+            4.05,
+            4.45,
+            "blue",
+            0.26
+          ]
+        ],
+        "pin_layout": {
+          "G1": {
+            "wx": 5.85,
+            "wy": 12.1,
+            "z": 1.35,
+            "side": "right",
+            "label": "DOOR"
+          },
+          "G3": {
+            "wx": -0.35,
+            "wy": 7.6,
+            "z": 1.3,
+            "side": "left",
+            "label": "FLOOR"
+          },
+          "G7": {
+            "wx": 6.08,
+            "wy": -0.68,
+            "z0": 1.65,
+            "z": 2.48,
+            "side": "right",
+            "label": "BALCONY"
+          },
+          "D1": {
+            "wx": 6.15,
+            "wy": 9.3,
+            "z": 1.75,
+            "side": "right",
+            "label": "EYE-LVL"
+          },
+          "D2": {
+            "wx": 0.45,
+            "wy": 2.1,
+            "z": 1.8,
+            "side": "left",
+            "label": "WIDE"
+          },
+          "iP17": {
+            "wx": 1.75,
+            "wy": 11.1,
+            "z": 1.75,
+            "side": "left",
+            "label": "GIMBAL"
+          }
+        }
+      }
+    },
+    {
+      "day": 2,
+      "date_label": "04 JAN 2027",
+      "weekday": "MONDAY",
+      "phase": "PRACTICE, OPENING CEREMONY & MARCH PAST",
+      "schedule_status": "STD BSFI FORMAT | PIN CEREMONY TIME ON ARRIVAL",
+      "itinerary_slots": [
+        {
+          "time": "08:30",
+          "label": "Final Classification"
+        },
+        {
+          "time": "10:00",
+          "label": "Official Court Practice"
+        },
+        {
+          "time": "14:30",
+          "label": "Opening Ceremony"
+        },
+        {
+          "time": "16:00",
+          "label": "State March Past"
+        }
+      ],
+      "court_diagram": {
+        "focus_note": "Focus: Center-locked State Placards (March Past) + clean dark backdrop for rotoscope!",
+        "gopro_mounts": [
+          {
+            "id": "G2",
+            "x": 0.08,
+            "y": 0.88,
+            "label": "G2 Wheel-Spoke Box"
+          },
+          {
+            "id": "G7",
+            "x": 0.8,
+            "y": 0.03,
+            "label": "G7 Balcony Parade Wide"
+          }
+        ],
+        "gimbal_paths": [
+          {
+            "points": [
+              [
+                0.5,
+                0.86
+              ],
+              [
+                0.5,
+                0.52
+              ],
+              [
+                0.5,
+                0.25
+              ]
+            ],
+            "label": "Center-Axis Placard Track"
+          },
+          {
+            "points": [
+              [
+                0.1,
+                0.72
+              ],
+              [
+                0.1,
+                0.42
+              ]
+            ],
+            "label": "Hero Dark-Wall Push-In"
+          }
+        ],
+        "dslr_stations": [
+          {
+            "id": "D1",
+            "x": 0.86,
+            "y": 0.78,
+            "label": "D1 State Captain Eye-Level"
+          },
+          {
+            "id": "D2",
+            "x": 0.2,
+            "y": 0.14,
+            "label": "D2 Balcony Opening Wide"
+          }
+        ],
+        "special_markers": [
+          {
+            "x": 0.5,
+            "y": 0.36,
+            "label": "Flag Cloth Wipe Zone (3 Takes)"
+          }
+        ]
+      },
+      "reel_1": {
+        "code": "R03",
+        "title": "STATE PLACARD MATCH-CUT",
+        "ref_file": "00_UserAttached_ChristAthletic2026 + 10_DGnWWWBsRnq",
+        "song_vibe": "Driving brass/drumline hip-hop drop (80/160 BPM)",
+        "tough_vfx": "Pixel-locked center-axis State Placard match-cut (PUNJAB->TN->KA->AP->INDIA) + flag cloth wipe!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 GRID",
+            "text": "8-10 State Placards centered at identical height & size (2.5s ea)."
+          },
+          {
+            "gear": "GP",
+            "spec": "G7 4K60L",
+            "text": "Locked overhead balcony wide of full wheelchair March Past (30s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Indian/State flag whipping straight across lens for wipe (3 takes)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "120FPS",
+            "text": "Eye-level wheel parade push-ins + lamp-lighting/oath close-up."
+          }
+        ],
+        "short_title": "STATE PLACARD MATCH-CUT",
+        "short_ref": "ChristAthletic + DGnWWW",
+        "short_vfx": "Center-locked state match-cuts + flag wipe",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GRID",
+            "cue": "8–10 centered placards"
+          },
+          {
+            "gear": "GP",
+            "spec": "G7 · 4K60L",
+            "cue": "Balcony parade wide"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Flag whip lens wipe"
+          },
+          {
+            "gear": "iP17",
+            "spec": "120fps · LOW",
+            "cue": "Wheel parade push-in"
+          }
+        ]
+      },
+      "reel_2": {
+        "code": "R04",
+        "title": "THE QUIET BEFORE FIRST END",
+        "ref_file": "07_C_bGI9YvQyx_IndoorSportsCine_48K.mp4 (48K)",
+        "song_vibe": "Moody atmospheric build -> crisp bass slam (~100 BPM)",
+        "tough_vfx": "Teal/amber indoor grade + rotoscoped 'PRECISION' behind shoulders + vertical shattered-glass 3-way split!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 ROTO",
+            "text": "3 star athletes breathing calm vs dark clean wall >=2m back (5s ea)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "120FPS",
+            "text": "Extreme tight: fingers gripping leather seams, eye blink, pointer (4s)."
+          },
+          {
+            "gear": "GP",
+            "spec": "G2 4K60L",
+            "text": "Low wheel-spoke angle rolling smoothly to throwing line (6s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Teammates fist-bumping / coach adjusting headset warm coda (4s)."
+          }
+        ],
+        "short_title": "QUIET BEFORE FIRST END",
+        "short_ref": "Indoor Sports Cine · 48K",
+        "short_vfx": "Rotoscoped 'PRECISION' + glass 3-way split",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · ROTO",
+            "cue": "Athletes vs dark wall"
+          },
+          {
+            "gear": "iP17",
+            "spec": "120fps · TIGHT",
+            "cue": "Fingers on leather seam"
+          },
+          {
+            "gear": "GP",
+            "spec": "G2 · 4K60L",
+            "cue": "Low wheel-spoke roll"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Coach fist-bump coda"
+          }
+        ]
+      },
+      "dslr_posts": [
+        {
+          "title": "AM: 23 STATES, ONE ARENA | PM: LOCK-IN PORTRAITS",
+          "lens": "24-70mm (ceremony) + 70-200mm f/2.8 (moody dark portraits)",
+          "brief": "2 carousels: Opening symmetry + flag salute; high-contrast eye-level seated portraits pre-Match 1."
+        }
+      ],
+      "nightly_tip": "Drop Day 2 clips + highlight which star athletes appear in which State Placards inside Notes.txt!",
+      "poster": {
+        "hero_title": "OPENING & MARCH PAST",
+        "focus_short": "State placards & dark-wall roto",
+        "hero_prop": "balcony_only",
+        "show_roll_trail": false,
+        "itinerary_short": [
+          {
+            "time": "08:30",
+            "label": "Classify"
+          },
+          {
+            "time": "10:00",
+            "label": "Practice"
+          },
+          {
+            "time": "14:30",
+            "label": "Opening"
+          },
+          {
+            "time": "16:00",
+            "label": "March Past"
+          }
+        ],
+        "dslr_title": "23 STATES, ONE ARENA · 2 POSTS",
+        "dslr_spec": "24–70 + 70–200 · Eye-Level",
+        "dslr_tags": [
+          "Flag Salute Wide",
+          "March Past Symmetry",
+          "Dark Wall Portraits"
+        ],
+        "balls": [
+          [
+            3.0,
+            4.95,
+            "jack",
+            0.25
+          ],
+          [
+            2.2,
+            5.15,
+            "red",
+            0.27
+          ],
+          [
+            3.8,
+            5.15,
+            "blue",
+            0.27
+          ]
+        ],
+        "pin_layout": {
+          "G2": {
+            "wx": -0.25,
+            "wy": 11.4,
+            "z": 1.35,
+            "side": "left",
+            "label": "SPOKE"
+          },
+          "G7": {
+            "wx": 6.08,
+            "wy": -0.68,
+            "z0": 1.65,
+            "z": 2.48,
+            "side": "right",
+            "label": "PARADE"
+          },
+          "D1": {
+            "wx": 5.8,
+            "wy": 9.6,
+            "z": 1.75,
+            "side": "right",
+            "label": "CAPTAIN"
+          },
+          "D2": {
+            "wx": 0.9,
+            "wy": 1.2,
+            "z": 2.0,
+            "side": "left",
+            "label": "WIDE"
+          },
+          "iP17": {
+            "wx": 3.05,
+            "wy": 6.6,
+            "z": 1.75,
+            "side": "right",
+            "label": "PLACARDS"
+          }
+        }
+      }
+    },
+    {
+      "day": 3,
+      "date_label": "05 JAN 2027",
+      "weekday": "TUESDAY",
+      "phase": "INDIVIDUAL POOLS - ROUND 1 (BC1-BC4)",
+      "schedule_status": "STD BSFI FORMAT | PIN COURT NUMBERS ON ARRIVAL",
+      "itinerary_slots": [
+        {
+          "time": "09:00",
+          "label": "Morning Pool Ends"
+        },
+        {
+          "time": "11:30",
+          "label": "BC3 & BC4 Feature Courts"
+        },
+        {
+          "time": "14:00",
+          "label": "Afternoon Pool Session"
+        },
+        {
+          "time": "17:00",
+          "label": "End-of-Day Highlights"
+        }
+      ],
+      "court_diagram": {
+        "focus_note": "Focus: Locked Jack-Zone GoPro G4 + matching height 50/50 split-frame shots!",
+        "gopro_mounts": [
+          {
+            "id": "G2",
+            "x": 0.08,
+            "y": 0.87,
+            "label": "G2 Box 1 Low Corner"
+          },
+          {
+            "id": "G4",
+            "x": 0.5,
+            "y": 0.05,
+            "label": "G4 Jack Zone Back-Edge"
+          }
+        ],
+        "gimbal_paths": [
+          {
+            "points": [
+              [
+                0.92,
+                0.9
+              ],
+              [
+                0.92,
+                0.58
+              ],
+              [
+                0.92,
+                0.25
+              ]
+            ],
+            "label": "BC1-BC4 Sideline Profile"
+          },
+          {
+            "points": [
+              [
+                0.14,
+                0.78
+              ],
+              [
+                0.5,
+                0.78
+              ],
+              [
+                0.86,
+                0.78
+              ]
+            ],
+            "label": "Throwing Line Parallel"
+          }
+        ],
+        "dslr_stations": [
+          {
+            "id": "D1",
+            "x": 0.9,
+            "y": 0.76,
+            "label": "D1 Release Hand 1/1600s"
+          },
+          {
+            "id": "D2",
+            "x": 0.12,
+            "y": 0.2,
+            "label": "D2 Opposite Face-On (Safe)"
+          }
+        ],
+        "special_markers": [
+          {
+            "x": 0.5,
+            "y": 0.44,
+            "label": "Target Cross: Live Jack Impacts"
+          }
+        ]
+      },
+      "reel_1": {
+        "code": "R05",
+        "title": "50/50 SPLIT: RELEASE & IMPACT",
+        "ref_file": "00_UserAttached_ChristAthletic2026 (13.7-16.0s split)",
+        "song_vibe": "Dark punchy snare-break percussion (90-105 BPM)",
+        "tough_vfx": "Razor 0px 50/50 horizontal split-frame (Top: throw release, Bottom: Jack explosion!) + 2f negative flash!",
+        "shots": [
+          {
+            "gear": "GP",
+            "spec": "G4 4K60L",
+            "text": "Locked behind back boundary angled at Cross (20min roll -> 5 hits!)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "120FPS",
+            "text": "Eye-level side profile BC2/BC4 throwing release (5 athletes x 5s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "120FPS LOCK",
+            "text": "MATCHING PAIR: Hands on ball (5s) + eyes dead ahead (5s) same height!"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Referee flipping red/blue paddle + dead-ball arm drop (3x 3s)."
+          }
+        ],
+        "short_title": "50/50 RELEASE & IMPACT",
+        "short_ref": "ChristAthletic Split",
+        "short_vfx": "Razor 50/50 split + 2f negative impact flash",
+        "short_shots": [
+          {
+            "gear": "GP",
+            "spec": "G4 · 4K60L",
+            "cue": "Jack zone 20m roll"
+          },
+          {
+            "gear": "iP17",
+            "spec": "120fps · SIDE",
+            "cue": "BC2/BC4 release profile"
+          },
+          {
+            "gear": "iP17",
+            "spec": "120fps · LOCK",
+            "cue": "Hands + eyes match pair"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Ref paddle flip call"
+          }
+        ]
+      },
+      "reel_2": {
+        "code": "R06",
+        "title": "FIVE CLASSES. ZERO LIMITS.",
+        "ref_file": "06_DOFdKasAUHk_MultiPanelSplit_16K.mp4 (16K)",
+        "song_vibe": "Energetic rhythmic beat (110-120 BPM)",
+        "tough_vfx": "5 stacked horizontal live-video strips (BC1/BC2/BC3/BC4/INDIA) slamming open to vertical smash!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 WIDE",
+            "text": "Pulled-back center strips (safe 1080x384 crop!): 2 each BC1-BC4 + Ref."
+          },
+          {
+            "gear": "iP17",
+            "spec": "120FPS",
+            "text": "Full-frame explosive vertical ball smash scattering cluster!"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Tight coach clap & cheering athlete reaction (4s)."
+          }
+        ],
+        "short_title": "FIVE CLASSES. ZERO LIMITS.",
+        "short_ref": "Multi-Panel Split · 16K",
+        "short_vfx": "5 stacked live strips slam into smash frame",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · WIDE",
+            "cue": "BC1–BC4 center strips"
+          },
+          {
+            "gear": "iP17",
+            "spec": "120fps · HERO",
+            "cue": "Vertical cluster smash"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Coach & athlete cheer"
+          }
+        ]
+      },
+      "dslr_posts": [
+        {
+          "title": "CAROUSEL: HOW BOCCIA WORKS - BC1 TO BC4 (8 SLIDES)",
+          "lens": "70-200mm f/2.8 | 1/1250s | Eye-Level",
+          "brief": "1 hero frame per class (BC1, BC2, BC3, BC4) + Jack ball macro + Ref paddle + Caliper + Court wide."
+        }
+      ],
+      "nightly_tip": "Keep G4 completely outside white boundary tape — never block live play or referee lines!",
+      "poster": {
+        "hero_title": "POOL MATCHES · RD 1",
+        "focus_short": "Jack impact G4 & 50/50 split",
+        "hero_prop": "",
+        "show_roll_trail": true,
+        "itinerary_short": [
+          {
+            "time": "09:00",
+            "label": "Pool Ends"
+          },
+          {
+            "time": "11:30",
+            "label": "BC3 / BC4"
+          },
+          {
+            "time": "14:00",
+            "label": "PM Session"
+          },
+          {
+            "time": "17:00",
+            "label": "Highlights"
+          }
+        ],
+        "dslr_title": "HOW BOCCIA WORKS · 8 SLIDES",
+        "dslr_spec": "1/1250s · 70–200 · Eye-Level",
+        "dslr_tags": [
+          "BC1–BC4 Hero Frames",
+          "Jack Ball Macro",
+          "Referee Paddle"
+        ],
+        "balls": [
+          [
+            3.0,
+            4.95,
+            "jack",
+            0.25
+          ],
+          [
+            2.52,
+            5.28,
+            "red",
+            0.27
+          ],
+          [
+            3.42,
+            4.78,
+            "blue",
+            0.27
+          ],
+          [
+            2.68,
+            4.42,
+            "blue",
+            0.27
+          ],
+          [
+            3.52,
+            5.65,
+            "red",
+            0.27
+          ],
+          [
+            2.9,
+            8.65,
+            "red",
+            0.29
+          ]
+        ],
+        "pin_layout": {
+          "G2": {
+            "wx": -0.25,
+            "wy": 11.2,
+            "z": 1.35,
+            "side": "left",
+            "label": "BOX 1"
+          },
+          "G4": {
+            "wx": 3.0,
+            "wy": -0.25,
+            "z": 1.95,
+            "side": "top",
+            "label": "JACK ZONE"
+          },
+          "D1": {
+            "wx": 5.9,
+            "wy": 9.3,
+            "z": 1.75,
+            "side": "right",
+            "label": "RELEASE"
+          },
+          "D2": {
+            "wx": 0.2,
+            "wy": 2.1,
+            "z": 1.85,
+            "side": "left",
+            "label": "FACE-ON"
+          },
+          "iP17": {
+            "wx": 5.8,
+            "wy": 5.4,
+            "z": 1.7,
+            "side": "right",
+            "label": "PROFILE"
+          }
+        }
+      }
+    },
+    {
+      "day": 4,
+      "date_label": "06 JAN 2027",
+      "weekday": "WEDNESDAY",
+      "phase": "INDIVIDUAL POOLS - ROUND 2 & DECIDERS",
+      "schedule_status": "STD BSFI FORMAT | WARM-UP CONSENT FOR G5 RAMP",
+      "itinerary_slots": [
+        {
+          "time": "09:00",
+          "label": "BC3 Ramp Feature Rounds"
+        },
+        {
+          "time": "12:00",
+          "label": "Pool Qualification Battles"
+        },
+        {
+          "time": "14:30",
+          "label": "Tie-Break Shootouts"
+        },
+        {
+          "time": "17:00",
+          "label": "KO Bracket Confirmed"
+        }
+      ],
+      "court_diagram": {
+        "focus_note": "Focus: G5 warm-up ramp chute POV + quiet sideline audio & assistant bonds!",
+        "gopro_mounts": [
+          {
+            "id": "G3",
+            "x": 0.05,
+            "y": 0.56,
+            "label": "G3 Ball Pass-By Low"
+          },
+          {
+            "id": "G5",
+            "x": 0.36,
+            "y": 0.88,
+            "label": "G5 Ramp POV (WARM-UP!)"
+          }
+        ],
+        "gimbal_paths": [
+          {
+            "points": [
+              [
+                0.2,
+                0.9
+              ],
+              [
+                0.2,
+                0.72
+              ]
+            ],
+            "label": "BC3 Side Pointer Profile"
+          },
+          {
+            "points": [
+              [
+                0.86,
+                0.9
+              ],
+              [
+                0.86,
+                0.35
+              ]
+            ],
+            "label": "Assistant & Ref B-Roll"
+          }
+        ],
+        "dslr_stations": [
+          {
+            "id": "D1",
+            "x": 0.9,
+            "y": 0.86,
+            "label": "D1 Back-to-Court Bond"
+          },
+          {
+            "id": "D2",
+            "x": 0.14,
+            "y": 0.44,
+            "label": "D2 Caliper Macro Close-Up"
+          }
+        ],
+        "special_markers": [
+          {
+            "x": 0.36,
+            "y": 0.68,
+            "label": "Quiet Audio: 'Left... Ok!'"
+          }
+        ]
+      },
+      "reel_1": {
+        "code": "R07",
+        "title": "OVER-CHUTE BC3 SYMPHONY",
+        "ref_file": "01_DTmdf-KEW2z_AllIndiaAthletic_490K.mp4 (490K)",
+        "song_vibe": "Percussive Hindi/Punjabi build -> leather-knock drop (~96 BPM)",
+        "tough_vfx": "Speed-ramp down aluminum chute -> 0.40x exit -> snap Jack impact + behind-athlete 'FOCUS/PUSH!' type!",
+        "shots": [
+          {
+            "gear": "GP",
+            "spec": "G5 2.7K120",
+            "text": "WARM-UP CONSENT ONLY: mini-clip rear ramp chute toward Jack (5x)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "120FPS",
+            "text": "Low side profile BC3 pointer release + back-turned ramper (4x 5s)."
+          },
+          {
+            "gear": "GP",
+            "spec": "G3 4K60W",
+            "text": "Floor sideline 15cm clear: ball whizzing past lens (6s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 MIC",
+            "text": "Real athlete cue audio: 'Left... left... ok!' (goosebump opener!)."
+          }
+        ],
+        "short_title": "OVER-CHUTE BC3 SYMPHONY",
+        "short_ref": "AllIndia Athletic · 490K",
+        "short_vfx": "Chute speed-ramp → 0.40x exit + behind type",
+        "short_shots": [
+          {
+            "gear": "GP",
+            "spec": "G5 · 2.7K120",
+            "cue": "Ramp chute POV (warm-up)"
+          },
+          {
+            "gear": "iP17",
+            "spec": "120fps · LOW",
+            "cue": "BC3 pointer release"
+          },
+          {
+            "gear": "GP",
+            "spec": "G3 · 4K60W",
+            "cue": "Ball whiz past lens"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · MIC",
+            "cue": "'Left… left… ok!' audio"
+          }
+        ]
+      },
+      "reel_2": {
+        "code": "R08",
+        "title": "THE INVISIBLE HEROES",
+        "ref_file": "04_DLErfnntXp6_LetsMoveIndia_280K.mp4 (280K)",
+        "song_vibe": "Soulful uplifting acoustic/indie pulse (~92 BPM)",
+        "tough_vfx": "Lower-center whisper captions ('no ball / without trust / back turned') + warm halation match-cuts!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Ramper wiping wheels, handing ball, listening back-turned (6x 4s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Referee hovering caliper, wiping sweat, raising paddle (4x 4s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 MIC",
+            "text": "5s quiet corridor quote from coach/assistant on Boccia trust."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Athlete + assistant laughing together right post-match (5s)."
+          }
+        ],
+        "short_title": "THE INVISIBLE HEROES",
+        "short_ref": "LetsMoveIndia · 280K",
+        "short_vfx": "Whisper captions + warm halation match-cuts",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Ramper back-turned bond"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Ref hovering caliper"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · MIC",
+            "cue": "5s coach trust quote"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Post-match duo laugh"
+          }
+        ]
+      },
+      "dslr_posts": [
+        {
+          "title": "CAROUSEL: BACK TURNED, HEART ALL IN (7 SLIDES)",
+          "lens": "70-200mm f/2.8 | Natural Indoor Glow",
+          "brief": "Documentary essay honoring BC3 rampers, sports assistants & millimeter-accurate referees."
+        }
+      ],
+      "nightly_tip": "Get verbal athlete+coach thumbs-up before G5 warm-up clamp. Zero clamps during live scoring!",
+      "poster": {
+        "hero_title": "BC3 RAMPS & DECIDERS",
+        "focus_short": "Warm-up ramp POV & quiet audio",
+        "hero_prop": "ramp",
+        "show_roll_trail": true,
+        "itinerary_short": [
+          {
+            "time": "09:00",
+            "label": "BC3 Ramps"
+          },
+          {
+            "time": "12:00",
+            "label": "Qualifiers"
+          },
+          {
+            "time": "14:30",
+            "label": "Tie-Breaks"
+          },
+          {
+            "time": "17:00",
+            "label": "KO Bracket"
+          }
+        ],
+        "dslr_title": "BACK TURNED, ALL IN · 7 SLIDES",
+        "dslr_spec": "70–200mm f/2.8 · Natural Light",
+        "dslr_tags": [
+          "BC3 Ramp Partners",
+          "Referee Caliper",
+          "Post-Match Smiles"
+        ],
+        "balls": [
+          [
+            3.0,
+            4.95,
+            "jack",
+            0.25
+          ],
+          [
+            2.42,
+            5.45,
+            "red",
+            0.27
+          ],
+          [
+            3.48,
+            5.1,
+            "blue",
+            0.27
+          ],
+          [
+            2.6,
+            8.75,
+            "red",
+            0.29
+          ],
+          [
+            3.9,
+            4.4,
+            "blue",
+            0.26
+          ]
+        ],
+        "pin_layout": {
+          "G3": {
+            "wx": -0.35,
+            "wy": 7.1,
+            "z": 1.3,
+            "side": "left",
+            "label": "PASS-BY"
+          },
+          "G5": {
+            "wx": 1.7,
+            "wy": 10.65,
+            "z": 1.95,
+            "side": "left",
+            "label": "RAMP POV"
+          },
+          "D1": {
+            "wx": 5.85,
+            "wy": 10.6,
+            "z": 1.75,
+            "side": "right",
+            "label": "PARTNER"
+          },
+          "D2": {
+            "wx": 0.15,
+            "wy": 4.4,
+            "z": 1.7,
+            "side": "left",
+            "label": "CALIPER"
+          },
+          "iP17": {
+            "wx": 5.65,
+            "wy": 6.4,
+            "z": 1.75,
+            "side": "right",
+            "label": "MIC + B-ROLL"
+          }
+        }
+      }
+    },
+    {
+      "day": 5,
+      "date_label": "07 JAN 2027",
+      "weekday": "THURSDAY",
+      "phase": "INDIVIDUAL QUARTERFINALS & SEMIFINALS",
+      "schedule_status": "STD BSFI FORMAT | WIN-OR-GO-HOME KNOCKOUTS",
+      "itinerary_slots": [
+        {
+          "time": "09:00",
+          "label": "Quarterfinals (BC1-BC4)"
+        },
+        {
+          "time": "12:00",
+          "label": "Key Close-Call Measurements"
+        },
+        {
+          "time": "14:00",
+          "label": "Semifinals Showdown"
+        },
+        {
+          "time": "17:00",
+          "label": "Finalists Locked In"
+        }
+      ],
+      "court_diagram": {
+        "focus_note": "Focus: 7 eye-line semifinalist faces (Grid ON!) + caliper & cluster VFX plates!",
+        "gopro_mounts": [
+          {
+            "id": "G4",
+            "x": 0.5,
+            "y": 0.05,
+            "label": "G4 Tension Impact Low"
+          },
+          {
+            "id": "G7",
+            "x": 0.8,
+            "y": 0.03,
+            "label": "G7 Overhead KO Symmetry"
+          }
+        ],
+        "gimbal_paths": [
+          {
+            "points": [
+              [
+                0.14,
+                0.88
+              ],
+              [
+                0.14,
+                0.62
+              ]
+            ],
+            "label": "Brake & Tension Macro"
+          },
+          {
+            "points": [
+              [
+                0.86,
+                0.85
+              ],
+              [
+                0.86,
+                0.55
+              ]
+            ],
+            "label": "7-Face Eye-Line Portraits"
+          }
+        ],
+        "dslr_stations": [
+          {
+            "id": "D1",
+            "x": 0.9,
+            "y": 0.72,
+            "label": "D1 B&W High-Contrast Faces"
+          },
+          {
+            "id": "D2",
+            "x": 0.14,
+            "y": 0.34,
+            "label": "D2 Tight Cluster + Caliper"
+          }
+        ],
+        "special_markers": [
+          {
+            "x": 0.5,
+            "y": 0.44,
+            "label": "Post-End Top-Down Cluster Plate"
+          }
+        ]
+      },
+      "reel_1": {
+        "code": "R09",
+        "title": "MEASURE OF A MILLIMETER",
+        "ref_file": "00_UserAttached_ChristAthletic2026 + R2 Target HUD",
+        "song_vibe": "Heartbeat bass + ticking riser -> silence -> THUMP! (90 BPM)",
+        "tough_vfx": "Tracked caliper HUD + B&W planar-tracked 'SEMIFINAL | VIZAG 2027' court stencil + 0.40x breath freeze!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 90DEG",
+            "text": "POST-END ONLY: top-down 6-ball cluster around Jack (5s steady)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "120FPS",
+            "text": "Macro low-angle referee lowering caliper between red & blue (5s!)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Wheelchair brake click, squinting focus, coach breath-hold (5x 3s)."
+          },
+          {
+            "gear": "GP",
+            "spec": "G7 4K60L",
+            "text": "Overhead balcony live KO rally symmetry (10s)."
+          }
+        ],
+        "short_title": "MEASURE OF A MILLIMETER",
+        "short_ref": "ChristAthletic + HUD",
+        "short_vfx": "Tracked caliper HUD + court stencil + breath freeze",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · 90°",
+            "cue": "Top-down Jack cluster"
+          },
+          {
+            "gear": "iP17",
+            "spec": "120fps · MACRO",
+            "cue": "Caliper between balls"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Brake click & tension"
+          },
+          {
+            "gear": "GP",
+            "spec": "G7 · 4K60L",
+            "cue": "Balcony KO symmetry"
+          }
+        ]
+      },
+      "reel_2": {
+        "code": "R10",
+        "title": "LOCKED IN (3D DEPTH ORBIT)",
+        "ref_file": "NY 3D Ref 3 (Dha7KNVNqeS) + R2 Eye-Line Gun",
+        "song_vibe": "Heavy dark trap / WE ON GO feel (90-94 BPM)",
+        "tough_vfx": "2-frame 7-semifinalist eye-line face machine gun (y=700) + Apple Vision 3D orbit dome behind hero!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 GRID",
+            "text": "7-8 semifinalist eyes dead-center on TOP-THIRD gridline (3s each!)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 ROTO",
+            "text": "1 winner fist-pump/chair push vs uncluttered dark curtain (5s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "10+ punchy 2-3s KO rally inserts to feed 3D orbiting cards!"
+          }
+        ],
+        "short_title": "LOCKED IN · 3D ORBIT",
+        "short_ref": "NY 3D Ref 3 · Orbit Dome",
+        "short_vfx": "2f 7-face eye-line gun + 3D orbit dome",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GRID",
+            "cue": "7–8 top-third eyes"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · ROTO",
+            "cue": "Winner vs dark curtain"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "10+ crisp KO inserts"
+          }
+        ]
+      },
+      "dslr_posts": [
+        {
+          "title": "CAROUSEL: KNOCKOUT PRESSURE - B&W MONO (8 SLIDES)",
+          "lens": "70-200mm f/2.8 | Gritty High-Contrast B&W",
+          "brief": "Locked-in eyes, calipers hovering over leather, wheelchair brake grip & scoreboard drama."
+        }
+      ],
+      "nightly_tip": "Record EXACT real measurement margins / scores in Notes.txt — never invent fake HUD numbers!",
+      "poster": {
+        "hero_title": "QUARTERS & SEMIFINALS",
+        "focus_short": "7 eye-line faces & cluster plate",
+        "hero_prop": "vfx_plate",
+        "show_roll_trail": false,
+        "itinerary_short": [
+          {
+            "time": "09:00",
+            "label": "Quarters"
+          },
+          {
+            "time": "12:00",
+            "label": "Close Calls"
+          },
+          {
+            "time": "14:00",
+            "label": "Semifinals"
+          },
+          {
+            "time": "17:00",
+            "label": "Finalists"
+          }
+        ],
+        "dslr_title": "KNOCKOUT PRESSURE · B&W 8 SLIDES",
+        "dslr_spec": "70–200mm f/2.8 · High-Contrast B&W",
+        "dslr_tags": [
+          "Locked-In Eyes",
+          "Caliper Tension",
+          "Brake Grip Drama"
+        ],
+        "balls": [
+          [
+            3.0,
+            4.95,
+            "jack",
+            0.25
+          ],
+          [
+            2.52,
+            5.18,
+            "red",
+            0.27
+          ],
+          [
+            3.44,
+            5.12,
+            "blue",
+            0.27
+          ],
+          [
+            2.82,
+            4.46,
+            "red",
+            0.27
+          ],
+          [
+            3.24,
+            4.44,
+            "blue",
+            0.27
+          ],
+          [
+            2.95,
+            5.58,
+            "blue",
+            0.27
+          ]
+        ],
+        "pin_layout": {
+          "G4": {
+            "wx": 2.45,
+            "wy": -0.25,
+            "z": 1.55,
+            "side": "left",
+            "label": "IMPACT"
+          },
+          "G7": {
+            "wx": 6.08,
+            "wy": -0.68,
+            "z0": 1.65,
+            "z": 2.48,
+            "side": "right",
+            "label": "OVERHEAD"
+          },
+          "D1": {
+            "wx": 5.95,
+            "wy": 8.8,
+            "z": 1.75,
+            "side": "right",
+            "label": "B&W FACES"
+          },
+          "D2": {
+            "wx": 0.1,
+            "wy": 3.6,
+            "z": 1.8,
+            "side": "left",
+            "label": "CLUSTER"
+          },
+          "iP17": {
+            "wx": 0.25,
+            "wy": 9.8,
+            "z": 1.7,
+            "side": "left",
+            "label": "EYELINES"
+          }
+        }
+      }
+    },
+    {
+      "day": 6,
+      "date_label": "08 JAN 2027",
+      "weekday": "FRIDAY",
+      "phase": "INDIVIDUAL FINALS & MEDAL CEREMONY",
+      "schedule_status": "STD BSFI FORMAT | CHAMPIONSHIP FRIDAY",
+      "itinerary_slots": [
+        {
+          "time": "09:30",
+          "label": "Bronze Medal Matches"
+        },
+        {
+          "time": "13:30",
+          "label": "Gold Medal Finals"
+        },
+        {
+          "time": "17:00",
+          "label": "Medal Ceremony"
+        },
+        {
+          "time": "18:15",
+          "label": "Winner Portraits"
+        }
+      ],
+      "court_diagram": {
+        "focus_note": "Focus: Winning throw 120fps reaction + low podium G8 + raw post-match hugs!",
+        "gopro_mounts": [
+          {
+            "id": "G4",
+            "x": 0.5,
+            "y": 0.05,
+            "label": "G4 Finals Jack Zone"
+          },
+          {
+            "id": "G8",
+            "x": 0.22,
+            "y": 0.14,
+            "label": "G8 Podium Low Up-Angle"
+          }
+        ],
+        "gimbal_paths": [
+          {
+            "points": [
+              [
+                0.86,
+                0.86
+              ],
+              [
+                0.86,
+                0.45
+              ],
+              [
+                0.58,
+                0.22
+              ]
+            ],
+            "label": "Final Point -> Hug Pivot"
+          },
+          {
+            "points": [
+              [
+                0.14,
+                0.72
+              ],
+              [
+                0.14,
+                0.34
+              ]
+            ],
+            "label": "Kodak Slow-Mo Family Zone"
+          }
+        ],
+        "dslr_stations": [
+          {
+            "id": "D1",
+            "x": 0.5,
+            "y": 0.26,
+            "label": "D1 Podium Hero Eye-Level"
+          },
+          {
+            "id": "D2",
+            "x": 0.84,
+            "y": 0.64,
+            "label": "D2 Raw Tears & Hugs"
+          }
+        ],
+        "special_markers": [
+          {
+            "x": 0.3,
+            "y": 0.16,
+            "label": "GOLD PODIUM STEPS"
+          }
+        ]
+      },
+      "reel_1": {
+        "code": "R11",
+        "title": "CROWNED IN VIZAG",
+        "ref_file": "01_DTmdf-KEW2z (490K) + 07_C_bGI9YvQyx (48K)",
+        "song_vibe": "Explosive stadium anthem / Hindi stomp (95-115 BPM)",
+        "tough_vfx": "Giant 'CHAMPION!/GOLD!' occluded behind rotoscoped winners + shattered glass 3-way split + color bloom!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "120FPS GIMB",
+            "text": "Championship final release -> immediate pivot to raw winner roar (8s)."
+          },
+          {
+            "gear": "GP",
+            "spec": "G8 4K60L",
+            "text": "Locked low up-angle at podium: medals draped & flags raised (full)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 ROTO",
+            "text": "3 Gold winners turning to lens holding medal vs clean backdrop (4s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 MACRO",
+            "text": "Real Gold, Silver & Bronze medals clinking against India jersey (3s)."
+          }
+        ],
+        "short_title": "CROWNED IN VIZAG",
+        "short_ref": "AllIndia + Cine · 490K",
+        "short_vfx": "Occluded 'GOLD!' behind winners + glass split",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "120fps · GIMB",
+            "cue": "Final throw → roar pivot"
+          },
+          {
+            "gear": "GP",
+            "spec": "G8 · 4K60L",
+            "cue": "Low podium medal drape"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · ROTO",
+            "cue": "Gold winners w/ medal"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · MACRO",
+            "cue": "Medals clinking jersey"
+          }
+        ]
+      },
+      "reel_2": {
+        "code": "R12",
+        "title": "PURE EMOTION (KODAK 35MM)",
+        "ref_file": "Pack 7 R3 (Kodak Portra) + 07_C_bGI9YvQyx hug",
+        "song_vibe": "Warm nostalgic soul / gentle acoustic glow",
+        "tough_vfx": "Portra 35mm espresso shadows + whisper words (years./miles./gold./home.) + 0.45x hug slow-mo!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "120FPS",
+            "text": "Post-match hugs: athlete w/ parent, coach & opponent (4x 5s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Hands holding medal ribbon, wheel rolling to sunlit exit (4x 4s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 MIC",
+            "text": "Arena applause gently fading into room tone (6s audio bed)."
+          }
+        ],
+        "short_title": "PURE EMOTION · KODAK 35MM",
+        "short_ref": "Portra 35mm + Hug Cine",
+        "short_vfx": "Portra shadows + 0.45x hug slow-mo whispers",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "120fps · SLOW",
+            "cue": "Parent & coach hugs"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Medal ribbon to sunlight"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · MIC",
+            "cue": "Arena applause fade bed"
+          }
+        ]
+      },
+      "dslr_posts": [
+        {
+          "title": "2 CAROUSELS: 2027 CHAMPIONS | MORE THAN MEDALS",
+          "lens": "24-70mm (podium) + 70-200mm f/2.8 (hugs/medals)",
+          "brief": "Post 1: Official Gold/Silver/Bronze champions. Post 2: Raw sportsmanship hugs & family tears."
+        }
+      ],
+      "nightly_tip": "List exact Winner Names + States + BC Class in Notes.txt so zero medals get miscredited!",
+      "poster": {
+        "hero_title": "FINALS & MEDAL DAY",
+        "focus_short": "Gold throw roar & podium steps",
+        "hero_prop": "podium",
+        "show_roll_trail": true,
+        "itinerary_short": [
+          {
+            "time": "09:30",
+            "label": "Bronze"
+          },
+          {
+            "time": "13:30",
+            "label": "Gold Finals"
+          },
+          {
+            "time": "17:00",
+            "label": "Medals"
+          },
+          {
+            "time": "18:15",
+            "label": "Portraits"
+          }
+        ],
+        "dslr_title": "2027 CHAMPIONS · 2 CAROUSELS",
+        "dslr_spec": "24–70 + 70–200 · Eye-Level",
+        "dslr_tags": [
+          "Gold Podium Heroes",
+          "Raw Medal Hugs",
+          "Family Tears"
+        ],
+        "balls": [
+          [
+            3.0,
+            4.95,
+            "jack",
+            0.25
+          ],
+          [
+            2.64,
+            5.2,
+            "red",
+            0.28
+          ],
+          [
+            3.42,
+            5.1,
+            "blue",
+            0.27
+          ],
+          [
+            3.02,
+            8.6,
+            "red",
+            0.29
+          ]
+        ],
+        "pin_layout": {
+          "G4": {
+            "wx": 3.25,
+            "wy": -0.25,
+            "z": 1.6,
+            "side": "right",
+            "label": "FINALS JACK"
+          },
+          "G8": {
+            "wx": -0.35,
+            "wy": -0.95,
+            "z": 1.85,
+            "side": "left",
+            "label": "PODIUM LOW"
+          },
+          "D1": {
+            "wx": 4.9,
+            "wy": 2.6,
+            "z": 1.85,
+            "side": "right",
+            "label": "PODIUM"
+          },
+          "D2": {
+            "wx": 5.85,
+            "wy": 8.4,
+            "z": 1.65,
+            "side": "right",
+            "label": "HUGS"
+          },
+          "iP17": {
+            "wx": 0.25,
+            "wy": 6.9,
+            "z": 1.65,
+            "side": "left",
+            "label": "ROAR PIVOT"
+          }
+        }
+      }
+    },
+    {
+      "day": 7,
+      "date_label": "09 JAN 2027",
+      "weekday": "SATURDAY",
+      "phase": "PAIRS (BC3/BC4) & TEAMS (BC1/BC2) ROUNDS",
+      "schedule_status": "STD BSFI FORMAT | TEAM ENERGY PEAK",
+      "itinerary_slots": [
+        {
+          "time": "09:00",
+          "label": "Pairs & Teams Pools"
+        },
+        {
+          "time": "12:30",
+          "label": "Tactical Timeout Moments"
+        },
+        {
+          "time": "14:00",
+          "label": "Quarterfinals & Semis"
+        },
+        {
+          "time": "17:30",
+          "label": "Finals Matchups Set"
+        }
+      ],
+      "court_diagram": {
+        "focus_note": "Focus: GoPro G6 floor-up team huddle + 20+ colorful jersey clips for 3D cloud!",
+        "gopro_mounts": [
+          {
+            "id": "G6",
+            "x": 0.5,
+            "y": 0.52,
+            "label": "G6 Floor Face-Up Huddle!"
+          },
+          {
+            "id": "G7",
+            "x": 0.8,
+            "y": 0.03,
+            "label": "G7 Balcony 0.5s Timelapse"
+          }
+        ],
+        "gimbal_paths": [
+          {
+            "points": [
+              [
+                0.14,
+                0.9
+              ],
+              [
+                0.5,
+                0.9
+              ],
+              [
+                0.86,
+                0.9
+              ]
+            ],
+            "label": "3-Chair Team Bench Dolly"
+          },
+          {
+            "points": [
+              [
+                0.88,
+                0.72
+              ],
+              [
+                0.88,
+                0.24
+              ]
+            ],
+            "label": "Multi-Jersey Cloud Harvest"
+          }
+        ],
+        "dslr_stations": [
+          {
+            "id": "D1",
+            "x": 0.88,
+            "y": 0.84,
+            "label": "D1 3-Head Tactical Huddle"
+          },
+          {
+            "id": "D2",
+            "x": 0.14,
+            "y": 0.22,
+            "label": "D2 Sync Cheer Wide"
+          }
+        ],
+        "special_markers": [
+          {
+            "x": 0.5,
+            "y": 0.52,
+            "label": "WARM-UP CORNER HUDDLE RING"
+          }
+        ]
+      },
+      "reel_1": {
+        "code": "R13",
+        "title": "CIRCLE OF INDIA (GOPRO VIRAL)",
+        "ref_file": "09_C4nbPbRNISU_LowAngleHuddle_GoPro.mp4 + 03_DSfWuG",
+        "song_vibe": "High-energy desi drum / anthem hype (110-126 BPM)",
+        "tough_vfx": "Beat-locked radial spin-zoom straight out of flat floor-up team huddle into stacked 2-panel rally whips!",
+        "shots": [
+          {
+            "gear": "GP",
+            "spec": "G6 SV 4K60",
+            "text": "WARM-UP CONSENT: Flat lens-up towel; 1-2 teams cheer in ring (3x 8s)!"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Smooth dolly across 3-wheelchair Team bench talking strategy (6s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Fist-bumps, ball hand-offs & synchronized team cheers (6x 2.5s)."
+          },
+          {
+            "gear": "GP",
+            "spec": "G7 0.5s TL",
+            "text": "Balcony timelapse of bustling 6-court Pairs/Team rounds!"
+          }
+        ],
+        "short_title": "CIRCLE OF INDIA · GOPRO",
+        "short_ref": "Huddle GoPro Viral",
+        "short_vfx": "Radial spin-zoom out of floor-up huddle ring",
+        "short_shots": [
+          {
+            "gear": "GP",
+            "spec": "G6 · SV 4K60",
+            "cue": "Flat lens-up team ring"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "3-chair bench dolly"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Fist-bumps & hand-offs"
+          },
+          {
+            "gear": "GP",
+            "spec": "G7 · 0.5s TL",
+            "cue": "Balcony 6-court lapse"
+          }
+        ]
+      },
+      "reel_2": {
+        "code": "R14",
+        "title": "STRATEGY IN MOTION (3D CLOUD)",
+        "ref_file": "NY 3D Ref 1 (DhcmLhEJYcW) Floating Video Cloud",
+        "song_vibe": "Cinematic orchestral build -> 35-cut blitz (~125 BPM)",
+        "tough_vfx": "32 live Pairs/Teams clips in true 3D pinhole cloud -> quintic zoom-through center hero portal!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 VARIETY",
+            "text": "20+ crisp 2-3s clips across ALL jersey colors (red/blue/green/gold)!"
+          },
+          {
+            "gear": "iP17",
+            "spec": "120FPS HERO",
+            "text": "1 clean center-framed portal clip: captain release -> roar (5s)."
+          }
+        ],
+        "short_title": "STRATEGY IN MOTION · 3D",
+        "short_ref": "NY 3D Ref 1 · Video Cloud",
+        "short_vfx": "32-clip 3D floating cloud → portal zoom",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · MULTI",
+            "cue": "20+ jersey color clips"
+          },
+          {
+            "gear": "iP17",
+            "spec": "120fps · HERO",
+            "cue": "Center captain portal"
+          }
+        ]
+      },
+      "dslr_posts": [
+        {
+          "title": "CAROUSEL: CHESS WITH LEATHER BALLS (8 SLIDES)",
+          "lens": "70-200mm f/2.8 + 24-70mm | Multi-Color Team Energy",
+          "brief": "Tight 3-head huddles, tactical pointing downcourt, BC3/BC4 synchronized comms & cheers."
+        }
+      ],
+      "nightly_tip": "Color diversity makes the 3D floating cloud look 10x richer — hit every colorful state jersey!",
+      "poster": {
+        "hero_title": "PAIRS & TEAMS ROUNDS",
+        "focus_short": "Floor-up huddle & colorful jerseys",
+        "hero_prop": "huddle_ring",
+        "show_roll_trail": false,
+        "itinerary_short": [
+          {
+            "time": "09:00",
+            "label": "Pools"
+          },
+          {
+            "time": "12:30",
+            "label": "Timeouts"
+          },
+          {
+            "time": "14:00",
+            "label": "QF & Semis"
+          },
+          {
+            "time": "17:30",
+            "label": "Finals Set"
+          }
+        ],
+        "dslr_title": "CHESS WITH LEATHER · 8 SLIDES",
+        "dslr_spec": "70–200 + 24–70 · Team Energy",
+        "dslr_tags": [
+          "3-Head Huddles",
+          "Tactical Pointing",
+          "Sync Team Cheers"
+        ],
+        "balls": [
+          [
+            2.05,
+            5.2,
+            "red",
+            0.27
+          ],
+          [
+            3.95,
+            5.2,
+            "blue",
+            0.27
+          ],
+          [
+            3.0,
+            3.85,
+            "jack",
+            0.25
+          ],
+          [
+            2.55,
+            6.45,
+            "blue",
+            0.26
+          ],
+          [
+            3.5,
+            6.45,
+            "red",
+            0.26
+          ]
+        ],
+        "pin_layout": {
+          "G6": {
+            "wx": 3.0,
+            "wy": 5.2,
+            "z": 2.15,
+            "side": "left",
+            "label": "HUDDLE CAM"
+          },
+          "G7": {
+            "wx": 6.08,
+            "wy": -0.68,
+            "z0": 1.65,
+            "z": 2.48,
+            "side": "right",
+            "label": "TIMELAPSE"
+          },
+          "D1": {
+            "wx": 5.9,
+            "wy": 10.2,
+            "z": 1.75,
+            "side": "right",
+            "label": "HUDDLE"
+          },
+          "D2": {
+            "wx": 0.2,
+            "wy": 2.3,
+            "z": 1.85,
+            "side": "left",
+            "label": "CHEERS"
+          },
+          "iP17": {
+            "wx": 3.05,
+            "wy": 11.4,
+            "z": 1.75,
+            "side": "left",
+            "label": "BENCH DOLLY"
+          }
+        }
+      }
+    },
+    {
+      "day": 8,
+      "date_label": "10 JAN 2027",
+      "weekday": "SUNDAY",
+      "phase": "PAIRS/TEAMS FINALS, CLOSING & TROPHIES",
+      "schedule_status": "STD BSFI FORMAT | GRAND CHAMPIONSHIP FINALE",
+      "itinerary_slots": [
+        {
+          "time": "09:30",
+          "label": "Pairs & Teams Finals"
+        },
+        {
+          "time": "14:00",
+          "label": "Closing & Overall Trophy"
+        },
+        {
+          "time": "16:00",
+          "label": "Mega Group Photo"
+        },
+        {
+          "time": "17:00",
+          "label": "Sunset Flag & Goodbyes"
+        }
+      ],
+      "court_diagram": {
+        "focus_note": "Focus: 12s LOCKED tripod balcony finale plate + Trophy lift G8 + Sunset Flag!",
+        "gopro_mounts": [
+          {
+            "id": "G8",
+            "x": 0.24,
+            "y": 0.14,
+            "label": "G8 Trophy Lift Low Up"
+          },
+          {
+            "id": "G7",
+            "x": 0.8,
+            "y": 0.03,
+            "label": "G7 Locked 12s Hall Finale"
+          }
+        ],
+        "gimbal_paths": [
+          {
+            "points": [
+              [
+                0.14,
+                0.8
+              ],
+              [
+                0.5,
+                0.24
+              ],
+              [
+                0.86,
+                0.8
+              ]
+            ],
+            "label": "Victory Walk & Goodbyes"
+          },
+          {
+            "points": [
+              [
+                0.5,
+                0.65
+              ],
+              [
+                0.5,
+                0.45
+              ]
+            ],
+            "label": "Final Single Red Ball Pick-Up"
+          }
+        ],
+        "dslr_stations": [
+          {
+            "id": "D1",
+            "x": 0.5,
+            "y": 0.28,
+            "label": "D1 Overall Trophy Team Hero"
+          },
+          {
+            "id": "D2",
+            "x": 0.5,
+            "y": 0.72,
+            "label": "D2 Empty Hall Last Ball"
+          }
+        ],
+        "special_markers": [
+          {
+            "x": 0.5,
+            "y": 0.12,
+            "label": "CENTER-SPINE LOGO WIPE PLATE"
+          }
+        ]
+      },
+      "reel_1": {
+        "code": "R15",
+        "title": "THE 8-DAY CLIMAX (TOUGH FINALE)",
+        "ref_file": "00_UserAttached_ChristAthletic2026 (33.8-40.3s!)",
+        "song_vibe": "Anthem drumline -> snare roll -> silent slam ring-out",
+        "tough_vfx": "16-frame B&W flashback strobe (Days 1-8!) + center-spine vertical white divider sliding BSFI & title!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 TRIPOD",
+            "text": "MONEY PLATE: 12s rock-solid symmetrical AMTZ balcony/exterior wide!"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Overall State Championship Trophy lift + roar (10s wide + tight)."
+          },
+          {
+            "gear": "GP",
+            "spec": "G8 4K60L",
+            "text": "Low floor angle looking up at trophy over wheelchairs (10s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Final jersey handshake & golden sunset walk-out of AMTZ Campus!"
+          }
+        ],
+        "short_title": "THE 8-DAY CLIMAX",
+        "short_ref": "ChristAthletic Finale",
+        "short_vfx": "16f B&W flashback + center-spine logo wipe",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · TRIPOD",
+            "cue": "12s locked hall wide"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Overall Trophy lift"
+          },
+          {
+            "gear": "GP",
+            "spec": "G8 · 4K60L",
+            "cue": "Low trophy up-angle"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Sunset campus walk-out"
+          }
+        ]
+      },
+      "reel_2": {
+        "code": "R16",
+        "title": "THANK YOU, VIZAG",
+        "ref_file": "08_DWlhC2iE3Tj (130K) + BSFI Gold Medallion Finale",
+        "song_vibe": "Nostalgic triumphant closer (non-looping ring-out!)",
+        "tough_vfx": "8-day arc (DAY 01->08 counter) + fiery 35mm leak + forged gold BSFI medallion over real sunset flag!",
+        "shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 LOCK",
+            "text": "Golden-hour Indian Flag billowing vs Vizag coastal sky (8s!)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 GIMB",
+            "text": "Athletes waving goodbye + rolling suitcases together (3x 4s)."
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 POETIC",
+            "text": "Dimming lights: last red ball picked off quiet empty blue court (6s)."
+          }
+        ],
+        "short_title": "THANK YOU, VIZAG",
+        "short_ref": "Gold Medallion Finale",
+        "short_vfx": "DAY 01→08 arc + 35mm leak + gold medallion",
+        "short_shots": [
+          {
+            "gear": "iP17",
+            "spec": "4K60 · LOCK",
+            "cue": "Sunset Indian Flag"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · GIMB",
+            "cue": "Waves & rolling bags"
+          },
+          {
+            "gear": "iP17",
+            "spec": "4K60 · POETIC",
+            "cue": "Last red ball pick-up"
+          }
+        ]
+      },
+      "dslr_posts": [
+        {
+          "title": "MEGA CAROUSEL: 8 DAYS AT AMTZ VIZAG (10 SLIDES)",
+          "lens": "Best-of-Week 24-70mm + 70-200mm f/2.8",
+          "brief": "Slide 1: Overall Trophy. Slides 2-9: 1 hero frame/day (D1-D8). Slide 10: Empty blue court + Jack."
+        }
+      ],
+      "nightly_tip": "Final full SSD + Google Drive double-backup of ALL 8 days before formatting cards!",
+      "poster": {
+        "hero_title": "FINALS, CLOSING & TROPHY",
+        "focus_short": "12s balcony plate & trophy lift",
+        "hero_prop": "podium",
+        "show_roll_trail": false,
+        "itinerary_short": [
+          {
+            "time": "09:30",
+            "label": "Finals"
+          },
+          {
+            "time": "14:00",
+            "label": "Trophy"
+          },
+          {
+            "time": "16:00",
+            "label": "Group Pic"
+          },
+          {
+            "time": "17:00",
+            "label": "Sunset Flag"
+          }
+        ],
+        "dslr_title": "8 DAYS AT AMTZ VIZAG · 10 SLIDES",
+        "dslr_spec": "Best of Week · 24–70 + 70–200",
+        "dslr_tags": [
+          "Overall Trophy",
+          "Day 1–8 Best Frames",
+          "Last Ball Empty Hall"
+        ],
+        "balls": [
+          [
+            3.0,
+            5.05,
+            "jack",
+            0.25
+          ],
+          [
+            2.9,
+            6.25,
+            "red",
+            0.28
+          ]
+        ],
+        "pin_layout": {
+          "G8": {
+            "wx": -0.35,
+            "wy": -0.95,
+            "z": 1.85,
+            "side": "left",
+            "label": "TROPHY LOW"
+          },
+          "G7": {
+            "wx": 6.08,
+            "wy": -0.68,
+            "z0": 1.65,
+            "z": 2.48,
+            "side": "right",
+            "label": "12s FINALE"
+          },
+          "D1": {
+            "wx": 4.95,
+            "wy": 2.7,
+            "z": 1.85,
+            "side": "right",
+            "label": "TEAM HERO"
+          },
+          "D2": {
+            "wx": 4.85,
+            "wy": 8.9,
+            "z": 1.65,
+            "side": "right",
+            "label": "LAST BALL"
+          },
+          "iP17": {
+            "wx": 0.3,
+            "wy": 7.4,
+            "z": 1.7,
+            "side": "left",
+            "label": "VICTORY WALK"
+          }
+        }
+      }
+    }
+  ]
+}
